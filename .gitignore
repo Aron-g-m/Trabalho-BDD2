@@ -1,0 +1,14 @@
+# ambiente virtual e caches
+.venv/
+__pycache__/
+*.pyc
+.cache/
+logs/
+.sqlmesh/
+
+# segredos
+.env
+
+# sistema
+.DS_Store
+Thumbs.db
