@@ -1,0 +1,21 @@
+[{
+  "_id": "High",
+  "count": 181,
+  "avgSleepHrs": 6.47403314917127,
+  "avgScreenHrs": 7.058011049723757,
+  "avgActivityHrs": 5.15303867403315
+},
+{
+  "_id": "Medium",
+  "count": 492,
+  "avgSleepHrs": 6.401626016260162,
+  "avgScreenHrs": 6.871341463414634,
+  "avgActivityHrs": 5.084552845528455
+},
+{
+  "_id": "Low",
+  "count": 327,
+  "avgSleepHrs": 6.511926605504588,
+  "avgScreenHrs": 6.883792048929664,
+  "avgActivityHrs": 4.841896024464831
+}]

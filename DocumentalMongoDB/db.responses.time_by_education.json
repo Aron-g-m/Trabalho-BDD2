@@ -1,0 +1,77 @@
+[{
+  "_id": "BA",
+  "count": 62,
+  "avgSleepHrs": 6.548387096774194,
+  "avgScreenHrs": 6.658064516129032,
+  "avgActivityHrs": 5.312903225806451
+},
+{
+  "_id": "BSc",
+  "count": 85,
+  "avgSleepHrs": 6.549411764705883,
+  "avgScreenHrs": 7.209411764705882,
+  "avgActivityHrs": 5.221176470588236
+},
+{
+  "_id": "BTech",
+  "count": 84,
+  "avgSleepHrs": 6.360714285714285,
+  "avgScreenHrs": 6.198809523809524,
+  "avgActivityHrs": 5.521428571428571
+},
+{
+  "_id": "Class 10",
+  "count": 87,
+  "avgSleepHrs": 6.242528735632185,
+  "avgScreenHrs": 7.1482758620689655,
+  "avgActivityHrs": 5.0137931034482754
+},
+{
+  "_id": "Class 11",
+  "count": 88,
+  "avgSleepHrs": 6.425,
+  "avgScreenHrs": 6.6625,
+  "avgActivityHrs": 5.140909090909091
+},
+{
+  "_id": "Class 12",
+  "count": 47,
+  "avgSleepHrs": 6.38936170212766,
+  "avgScreenHrs": 6.425531914893617,
+  "avgActivityHrs": 4.872340425531915
+},
+{
+  "_id": "Class 8",
+  "count": 50,
+  "avgSleepHrs": 6.513999999999999,
+  "avgScreenHrs": 7.398,
+  "avgActivityHrs": 4.978
+},
+{
+  "_id": "Class 9",
+  "count": 87,
+  "avgSleepHrs": 6.748275862068966,
+  "avgScreenHrs": 6.728735632183907,
+  "avgActivityHrs": 5.093103448275862
+},
+{
+  "_id": "MA",
+  "count": 129,
+  "avgSleepHrs": 6.4364341085271315,
+  "avgScreenHrs": 6.9,
+  "avgActivityHrs": 4.7984496124031
+},
+{
+  "_id": "MSc",
+  "count": 138,
+  "avgSleepHrs": 6.558695652173913,
+  "avgScreenHrs": 7.073913043478261,
+  "avgActivityHrs": 4.807246376811594
+},
+{
+  "_id": "MTech",
+  "count": 143,
+  "avgSleepHrs": 6.271328671328671,
+  "avgScreenHrs": 7.21048951048951,
+  "avgActivityHrs": 4.815384615384615
+}]

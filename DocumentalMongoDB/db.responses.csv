@@ -1,0 +1,1001 @@
+_id;Gender;Age;Education Level;Screen Time (hrs/day);Sleep Duration (hrs);Physical Activity (hrs/week);Stress Level;Anxious Before Exams;Academic Performance Change
+6b1219b6f3ba2a0e19479366;Male;15;Class 8;7.1;8.9;9.3;Medium;false;Same
+6b1219b6f3ba2a0e19479367;Female;25;MSc;3.3;5;0.2;Medium;false;Same
+6b1219b6f3ba2a0e19479368;Male;20;BTech;9.5;5.4;6.2;Medium;false;Same
+6b1219b6f3ba2a0e19479369;Male;20;BA;10.8;5.6;5.5;High;true;Same
+6b1219b6f3ba2a0e1947936a;Female;17;Class 11;2.8;5.4;3.1;Medium;true;Same
+6b1219b6f3ba2a0e1947936b;Male;23;MSc;8.6;8.4;0.1;Low;false;Improved
+6b1219b6f3ba2a0e1947936c;Male;22;MTech;3.6;6.6;0.5;Medium;true;Improved
+6b1219b6f3ba2a0e1947936d;Male;25;MTech;7;4.7;4.5;Medium;false;Same
+6b1219b6f3ba2a0e1947936e;Male;20;BA;4.8;5;7.9;Medium;false;Improved
+6b1219b6f3ba2a0e1947936f;Female;16;Class 9;8.9;8.4;7.8;Low;true;Improved
+6b1219b6f3ba2a0e19479370;Female;15;Class 8;8;7.3;0.8;Low;false;Same
+6b1219b6f3ba2a0e19479371;Male;23;MSc;10.3;8.8;3.7;High;true;Same
+6b1219b6f3ba2a0e19479372;Female;16;Class 10;5.8;4.4;6.7;High;false;Same
+6b1219b6f3ba2a0e19479373;Female;23;MA;11.2;4.3;1.4;Low;false;Improved
+6b1219b6f3ba2a0e19479374;Male;22;MSc;8.9;7.8;5.3;High;false;Declined
+6b1219b6f3ba2a0e19479375;Male;21;MA;11.1;8.5;2.1;Medium;false;Declined
+6b1219b6f3ba2a0e19479376;Male;25;MTech;11.5;5.6;0.4;Medium;true;Declined
+6b1219b6f3ba2a0e19479377;Female;18;Class 11;7;4.8;9.9;Low;true;Declined
+6b1219b6f3ba2a0e19479378;Female;16;Class 9;9.7;7.2;1.5;High;false;Same
+6b1219b6f3ba2a0e19479379;Male;18;Class 11;2.5;7.9;2.8;High;true;Same
+6b1219b6f3ba2a0e1947937a;Female;20;BTech;6.9;5.4;6.8;Medium;false;Declined
+6b1219b6f3ba2a0e1947937b;Male;20;BA;6;7.3;3.9;Low;true;Same
+6b1219b6f3ba2a0e1947937c;Male;19;BSc;7.6;7.7;2.7;Low;false;Same
+6b1219b6f3ba2a0e1947937d;Female;15;Class 8;11;8.5;1.9;Medium;false;Improved
+6b1219b6f3ba2a0e1947937e;Male;17;Class 11;3;4.3;8.6;High;false;Improved
+6b1219b6f3ba2a0e1947937f;Female;26;MTech;4.7;6.8;9.6;Medium;true;Declined
+6b1219b6f3ba2a0e19479380;Female;24;MTech;9.9;7.9;0.7;Medium;false;Declined
+6b1219b6f3ba2a0e19479381;Male;24;MTech;3.2;8.2;0.9;Low;true;Improved
+6b1219b6f3ba2a0e19479382;Male;18;Class 11;7.9;4.7;1.6;Low;true;Declined
+6b1219b6f3ba2a0e19479383;Female;17;Class 11;7.9;4.9;3.2;Medium;false;Same
+6b1219b6f3ba2a0e19479384;Male;18;Class 11;5.4;4.6;8.4;Medium;false;Declined
+6b1219b6f3ba2a0e19479385;Male;16;Class 9;2.4;8.5;8.7;Low;false;Same
+6b1219b6f3ba2a0e19479386;Female;19;BA;9.5;4.5;1.1;High;true;Same
+6b1219b6f3ba2a0e19479387;Female;20;BSc;11.4;8.8;7.4;Medium;true;Declined
+6b1219b6f3ba2a0e19479388;Female;18;Class 12;10.6;8.6;8.8;Medium;true;Declined
+6b1219b6f3ba2a0e19479389;Female;20;BSc;10.6;6.4;8.2;High;false;Same
+6b1219b6f3ba2a0e1947938a;Male;18;Class 12;11.7;8.6;6.8;Medium;false;Same
+6b1219b6f3ba2a0e1947938b;Male;22;BSc;6.7;6.5;6.8;Low;false;Same
+6b1219b6f3ba2a0e1947938c;Male;25;MSc;8.3;7.6;6.8;Low;true;Same
+6b1219b6f3ba2a0e1947938d;Male;21;MTech;6.6;8.3;7.6;Medium;false;Improved
+6b1219b6f3ba2a0e1947938e;Female;23;MA;5.6;8.1;5.5;Medium;true;Same
+6b1219b6f3ba2a0e1947938f;Female;20;BTech;2.5;4.7;1.1;Low;true;Improved
+6b1219b6f3ba2a0e19479390;Female;16;Class 9;7.8;6.9;2;Low;true;Same
+6b1219b6f3ba2a0e19479391;Female;23;MSc;11.9;5.1;3;High;true;Improved
+6b1219b6f3ba2a0e19479392;Female;15;Class 9;2.4;6.6;5.4;Medium;false;Same
+6b1219b6f3ba2a0e19479393;Other;16;Class 10;9.4;6.2;5.1;Medium;true;Declined
+6b1219b6f3ba2a0e19479394;Female;21;BSc;7.9;6.8;9.6;Medium;false;Same
+6b1219b6f3ba2a0e19479395;Male;21;BA;9.3;7.3;3;Medium;true;Same
+6b1219b6f3ba2a0e19479396;Male;21;BTech;8;8.5;9.1;High;false;Declined
+6b1219b6f3ba2a0e19479397;Male;24;MA;5.1;5.4;5.7;Low;true;Same
+6b1219b6f3ba2a0e19479398;Male;20;BSc;7.2;7.8;6.8;Low;true;Declined
+6b1219b6f3ba2a0e19479399;Female;19;Class 12;10.7;7.2;8.1;Medium;false;Same
+6b1219b6f3ba2a0e1947939a;Female;20;BTech;4.9;5.1;2;Low;true;Same
+6b1219b6f3ba2a0e1947939b;Female;23;MTech;3.6;6.4;1;Medium;false;Same
+6b1219b6f3ba2a0e1947939c;Male;19;BTech;3.1;8.5;2.6;Medium;false;Same
+6b1219b6f3ba2a0e1947939d;Male;19;BA;8.7;9;0.4;Medium;true;Improved
+6b1219b6f3ba2a0e1947939e;Female;16;Class 9;11.1;7;9.2;Low;false;Declined
+6b1219b6f3ba2a0e1947939f;Female;16;Class 9;6.1;5.6;1.6;Low;true;Improved
+6b1219b6f3ba2a0e194793a0;Male;22;BSc;3.4;5;8.5;Low;true;Same
+6b1219b6f3ba2a0e194793a1;Male;16;Class 10;2.2;4.5;5.2;High;false;Same
+6b1219b6f3ba2a0e194793a2;Female;15;Class 9;4.7;6.1;6.8;Medium;true;Same
+6b1219b6f3ba2a0e194793a3;Male;25;MTech;11;5.6;4.4;Medium;false;Improved
+6b1219b6f3ba2a0e194793a4;Female;15;Class 9;10.3;8.5;0.3;High;true;Same
+6b1219b6f3ba2a0e194793a5;Other;18;Class 11;9.9;8;7.8;High;true;Improved
+6b1219b6f3ba2a0e194793a6;Male;22;MA;7.3;8.8;4;Medium;true;Same
+6b1219b6f3ba2a0e194793a7;Female;20;BTech;3.3;8.1;9.4;Medium;true;Same
+6b1219b6f3ba2a0e194793a8;Male;20;BTech;7.2;6;5.1;High;true;Declined
+6b1219b6f3ba2a0e194793a9;Female;15;Class 8;3.1;5.6;6;Low;false;Same
+6b1219b6f3ba2a0e194793aa;Female;21;BSc;5.8;7.3;9.9;Medium;true;Declined
+6b1219b6f3ba2a0e194793ab;Female;18;Class 12;7.7;7.2;3;High;false;Improved
+6b1219b6f3ba2a0e194793ac;Female;23;MSc;10;6.7;2.2;High;false;Improved
+6b1219b6f3ba2a0e194793ad;Male;17;Class 10;7;4.1;2.3;Medium;true;Improved
+6b1219b6f3ba2a0e194793ae;Female;25;MSc;3.2;7.8;8.8;High;true;Declined
+6b1219b6f3ba2a0e194793af;Male;26;MSc;4.1;5.2;9.8;Medium;false;Same
+6b1219b6f3ba2a0e194793b0;Female;15;Class 9;3.5;5.5;1.7;Medium;false;Declined
+6b1219b6f3ba2a0e194793b1;Male;25;MSc;2.6;8.7;9.1;Medium;false;Declined
+6b1219b6f3ba2a0e194793b2;Female;18;Class 12;9.8;4.7;2.6;Medium;true;Same
+6b1219b6f3ba2a0e194793b3;Female;22;MTech;9.1;6.6;1.7;High;true;Same
+6b1219b6f3ba2a0e194793b4;Male;21;MSc;9.8;4.9;9.4;Medium;true;Declined
+6b1219b6f3ba2a0e194793b5;Male;15;Class 9;7.6;8.3;0;High;false;Same
+6b1219b6f3ba2a0e194793b6;Male;15;Class 8;7.5;6.4;4.7;High;false;Improved
+6b1219b6f3ba2a0e194793b7;Male;24;MSc;3.9;5;5.8;Medium;false;Declined
+6b1219b6f3ba2a0e194793b8;Female;17;Class 10;10.6;4.6;5.9;High;true;Same
+6b1219b6f3ba2a0e194793b9;Male;16;Class 9;7.5;7.5;4.8;Medium;true;Improved
+6b1219b6f3ba2a0e194793ba;Female;24;MSc;10.5;4.1;5.2;Medium;false;Same
+6b1219b6f3ba2a0e194793bb;Female;21;BTech;5.6;7.2;7.6;High;true;Improved
+6b1219b6f3ba2a0e194793bc;Female;19;BSc;10.7;6.8;2.8;Low;true;Improved
+6b1219b6f3ba2a0e194793bd;Male;24;MA;5.8;6.8;2.9;Low;true;Same
+6b1219b6f3ba2a0e194793be;Female;19;BSc;4.6;6.4;3.6;Low;false;Declined
+6b1219b6f3ba2a0e194793bf;Male;26;MTech;11.5;5;0.6;Medium;true;Improved
+6b1219b6f3ba2a0e194793c0;Female;23;MSc;11.5;5.4;0.9;Low;true;Improved
+6b1219b6f3ba2a0e194793c1;Female;26;MSc;6.1;5.3;9.3;Medium;true;Same
+6b1219b6f3ba2a0e194793c2;Male;25;MTech;7.7;4.1;6.3;Medium;true;Improved
+6b1219b6f3ba2a0e194793c3;Female;20;BSc;10;8.2;9.9;Low;false;Same
+6b1219b6f3ba2a0e194793c4;Female;23;MTech;3.4;4.3;0.1;Low;false;Improved
+6b1219b6f3ba2a0e194793c5;Female;17;Class 10;11.5;5.8;3.3;Low;true;Improved
+6b1219b6f3ba2a0e194793c6;Male;22;MTech;5.1;6.7;1.1;Low;true;Improved
+6b1219b6f3ba2a0e194793c7;Female;20;BSc;5.4;5.5;6.8;Medium;true;Declined
+6b1219b6f3ba2a0e194793c8;Female;17;Class 10;6.4;4;8.5;Low;false;Declined
+6b1219b6f3ba2a0e194793c9;Male;17;Class 11;3.2;6.2;0.2;Medium;false;Improved
+6b1219b6f3ba2a0e194793ca;Female;19;BTech;5.2;4.6;5.8;Medium;true;Declined
+6b1219b6f3ba2a0e194793cb;Male;15;Class 9;2.6;5;4.9;Medium;false;Declined
+6b1219b6f3ba2a0e194793cc;Male;16;Class 10;2.3;7.5;5.9;Medium;false;Improved
+6b1219b6f3ba2a0e194793cd;Male;23;MTech;3.7;8.5;5.1;Low;false;Same
+6b1219b6f3ba2a0e194793ce;Other;18;Class 12;5.1;6.4;3.5;High;true;Same
+6b1219b6f3ba2a0e194793cf;Male;22;BTech;5.2;7.2;7.4;Low;true;Same
+6b1219b6f3ba2a0e194793d0;Female;26;MSc;2.2;6.4;0.1;Medium;true;Improved
+6b1219b6f3ba2a0e194793d1;Female;21;MSc;7.6;7.8;8.2;Medium;false;Same
+6b1219b6f3ba2a0e194793d2;Male;16;Class 10;7.8;4.9;2.6;Low;false;Same
+6b1219b6f3ba2a0e194793d3;Male;24;MA;10.7;4.6;0.8;Low;false;Declined
+6b1219b6f3ba2a0e194793d4;Female;23;MA;7.7;7.7;5.5;Low;false;Declined
+6b1219b6f3ba2a0e194793d5;Female;21;MSc;8.1;6.6;1.9;Low;true;Improved
+6b1219b6f3ba2a0e194793d6;Female;17;Class 10;6;4.2;5.9;Medium;false;Declined
+6b1219b6f3ba2a0e194793d7;Male;15;Class 9;7.7;4.7;8;Low;false;Improved
+6b1219b6f3ba2a0e194793d8;Female;20;BTech;9.8;7.7;6.3;Low;true;Improved
+6b1219b6f3ba2a0e194793d9;Male;20;BTech;4.9;5.5;4.7;High;false;Same
+6b1219b6f3ba2a0e194793da;Male;23;MTech;4.3;5;8.9;Medium;false;Improved
+6b1219b6f3ba2a0e194793db;Female;16;Class 10;9.3;5.4;5.8;Medium;true;Same
+6b1219b6f3ba2a0e194793dc;Male;16;Class 9;4.6;7.7;1;Medium;true;Declined
+6b1219b6f3ba2a0e194793dd;Female;18;Class 11;11.8;6.8;6.7;Low;false;Improved
+6b1219b6f3ba2a0e194793de;Male;20;BSc;9.2;6.1;0.3;Medium;true;Declined
+6b1219b6f3ba2a0e194793df;Male;17;Class 11;5.9;5.7;7.5;Medium;true;Same
+6b1219b6f3ba2a0e194793e0;Female;21;MA;4.2;4.8;5.4;Low;true;Declined
+6b1219b6f3ba2a0e194793e1;Female;24;MTech;4.5;7.2;3.2;Medium;false;Declined
+6b1219b6f3ba2a0e194793e2;Male;24;MSc;10.1;7.9;3.9;Low;false;Declined
+6b1219b6f3ba2a0e194793e3;Female;26;MTech;6.3;4.6;3.3;Medium;true;Same
+6b1219b6f3ba2a0e194793e4;Female;18;Class 12;5.1;8.4;2.8;Low;true;Same
+6b1219b6f3ba2a0e194793e5;Male;17;Class 11;9.6;5.3;0.9;Medium;false;Declined
+6b1219b6f3ba2a0e194793e6;Male;18;Class 11;8.7;8.5;4.1;Low;false;Declined
+6b1219b6f3ba2a0e194793e7;Male;23;MTech;9.6;7.5;6.4;Medium;true;Same
+6b1219b6f3ba2a0e194793e8;Male;23;MTech;4.2;4.4;4.9;Medium;false;Declined
+6b1219b6f3ba2a0e194793e9;Male;21;MA;6;6.6;5.8;High;true;Same
+6b1219b6f3ba2a0e194793ea;Male;22;MSc;3.6;7.8;6.2;Low;true;Improved
+6b1219b6f3ba2a0e194793eb;Male;26;MSc;5.3;8.5;8.3;Medium;true;Improved
+6b1219b6f3ba2a0e194793ec;Male;19;BTech;4.7;4.6;8.4;Medium;true;Improved
+6b1219b6f3ba2a0e194793ed;Female;17;Class 11;10.8;7.3;6.5;Low;false;Declined
+6b1219b6f3ba2a0e194793ee;Male;23;MA;2.8;6.5;6.2;Medium;true;Improved
+6b1219b6f3ba2a0e194793ef;Female;20;BSc;5.6;6.7;3.6;Low;true;Improved
+6b1219b6f3ba2a0e194793f0;Male;25;MTech;11.9;9;0.8;Medium;true;Declined
+6b1219b6f3ba2a0e194793f1;Female;17;Class 10;8.1;4.8;8.9;Low;true;Declined
+6b1219b6f3ba2a0e194793f2;Male;17;Class 11;7.3;6.8;4.2;High;true;Declined
+6b1219b6f3ba2a0e194793f3;Male;16;Class 10;3.5;4.5;8.5;High;true;Same
+6b1219b6f3ba2a0e194793f4;Female;26;MSc;11.6;8.7;4.4;Low;true;Declined
+6b1219b6f3ba2a0e194793f5;Male;18;Class 12;4.5;7.1;2.3;Medium;false;Declined
+6b1219b6f3ba2a0e194793f6;Female;23;MA;5.2;7.1;3.1;Low;true;Same
+6b1219b6f3ba2a0e194793f7;Male;15;Class 9;7.4;7.1;3.1;Medium;false;Improved
+6b1219b6f3ba2a0e194793f8;Female;23;MTech;7.3;8.9;3.8;Low;true;Improved
+6b1219b6f3ba2a0e194793f9;Female;16;Class 9;3.4;5.3;8.4;Low;true;Improved
+6b1219b6f3ba2a0e194793fa;Male;16;Class 9;2.9;5.3;0.2;Medium;false;Declined
+6b1219b6f3ba2a0e194793fb;Male;18;Class 11;8.8;8;1.4;Medium;true;Same
+6b1219b6f3ba2a0e194793fc;Male;24;MSc;11.9;7.1;7.4;Medium;false;Improved
+6b1219b6f3ba2a0e194793fd;Female;18;Class 12;2.8;4.1;8.5;Medium;true;Declined
+6b1219b6f3ba2a0e194793fe;Male;26;MTech;3.6;5.1;0.4;High;false;Same
+6b1219b6f3ba2a0e194793ff;Male;23;MSc;2.6;5.8;6;High;false;Declined
+6b1219b6f3ba2a0e19479400;Female;22;MSc;9.6;5.8;5.7;High;false;Same
+6b1219b6f3ba2a0e19479401;Female;16;Class 10;11.5;6.1;6.2;Low;false;Improved
+6b1219b6f3ba2a0e19479402;Female;15;Class 8;11.2;7.7;3.2;High;true;Declined
+6b1219b6f3ba2a0e19479403;Male;20;BA;11.7;4.8;9.3;Low;true;Improved
+6b1219b6f3ba2a0e19479404;Male;24;MSc;4.5;6.1;0.5;Medium;true;Improved
+6b1219b6f3ba2a0e19479405;Female;26;MSc;6.7;5.2;9.5;Medium;true;Same
+6b1219b6f3ba2a0e19479406;Male;25;MTech;8.4;4.2;1.7;High;false;Improved
+6b1219b6f3ba2a0e19479407;Female;24;MSc;7.1;5.1;0.7;Low;false;Same
+6b1219b6f3ba2a0e19479408;Female;18;Class 12;5.3;7.1;3;Low;true;Improved
+6b1219b6f3ba2a0e19479409;Female;18;Class 12;8.6;6.3;6.1;Low;true;Declined
+6b1219b6f3ba2a0e1947940a;Female;15;Class 8;4.5;6.8;3.2;Medium;false;Same
+6b1219b6f3ba2a0e1947940b;Female;24;MSc;8.4;5.6;2.3;Medium;false;Improved
+6b1219b6f3ba2a0e1947940c;Female;26;MTech;7.4;6.6;5.8;Medium;false;Declined
+6b1219b6f3ba2a0e1947940d;Female;15;Class 8;3;9;1.2;Medium;true;Improved
+6b1219b6f3ba2a0e1947940e;Male;21;MA;3.7;4.8;0.3;Low;false;Declined
+6b1219b6f3ba2a0e1947940f;Other;17;Class 10;3.8;5.1;2.9;Low;false;Same
+6b1219b6f3ba2a0e19479410;Male;26;MSc;4.8;7.1;9.2;High;false;Declined
+6b1219b6f3ba2a0e19479411;Male;15;Class 9;3.1;6.5;4.1;Low;true;Improved
+6b1219b6f3ba2a0e19479412;Female;21;BTech;6.3;8.6;0.3;Low;false;Declined
+6b1219b6f3ba2a0e19479413;Male;19;Class 12;2.7;7.6;5.8;Low;false;Declined
+6b1219b6f3ba2a0e19479414;Female;23;MA;10.5;7.2;4.6;High;false;Same
+6b1219b6f3ba2a0e19479415;Female;20;BTech;8.5;6.1;8;Medium;true;Same
+6b1219b6f3ba2a0e19479416;Female;15;Class 8;8.8;7.5;9.9;Low;false;Improved
+6b1219b6f3ba2a0e19479417;Male;24;MA;4.4;6.7;2.7;Medium;false;Declined
+6b1219b6f3ba2a0e19479418;Female;21;MSc;4.9;7.5;0.3;Low;true;Same
+6b1219b6f3ba2a0e19479419;Female;19;BSc;12;7.8;2;High;true;Improved
+6b1219b6f3ba2a0e1947941a;Female;24;MA;8.4;4.2;1.4;Medium;true;Same
+6b1219b6f3ba2a0e1947941b;Female;23;MTech;8.1;5.1;5.8;Low;true;Declined
+6b1219b6f3ba2a0e1947941c;Female;15;Class 9;3.8;8.3;3;Low;true;Declined
+6b1219b6f3ba2a0e1947941d;Female;23;MSc;9.9;8.9;2.3;Medium;true;Improved
+6b1219b6f3ba2a0e1947941e;Female;15;Class 9;4.3;8.8;9.7;Low;true;Same
+6b1219b6f3ba2a0e1947941f;Male;24;MA;4.4;5.3;2.3;Medium;true;Declined
+6b1219b6f3ba2a0e19479420;Female;16;Class 10;3.9;4.4;6.6;Medium;false;Same
+6b1219b6f3ba2a0e19479421;Male;18;Class 12;4.5;5.7;2.8;Low;false;Improved
+6b1219b6f3ba2a0e19479422;Male;17;Class 10;7.6;8;3.2;Low;false;Same
+6b1219b6f3ba2a0e19479423;Male;22;MSc;8.2;8.9;1.2;Medium;true;Declined
+6b1219b6f3ba2a0e19479424;Male;15;Class 8;10.6;8.3;3.5;Medium;true;Same
+6b1219b6f3ba2a0e19479425;Female;22;BTech;2.2;7;4.5;High;true;Same
+6b1219b6f3ba2a0e19479426;Female;25;MTech;4;8.9;4.2;Medium;true;Improved
+6b1219b6f3ba2a0e19479427;Female;25;MTech;8.2;8;8.1;Medium;false;Improved
+6b1219b6f3ba2a0e19479428;Male;19;BSc;10.5;8.5;5.7;Low;true;Improved
+6b1219b6f3ba2a0e19479429;Female;15;Class 8;4.8;5.7;1.5;Medium;false;Declined
+6b1219b6f3ba2a0e1947942a;Male;23;MA;11.6;4.8;4.8;Medium;false;Declined
+6b1219b6f3ba2a0e1947942b;Female;16;Class 10;3.1;4.4;0.7;Low;true;Declined
+6b1219b6f3ba2a0e1947942c;Female;15;Class 9;7.8;8.8;8.3;Low;false;Same
+6b1219b6f3ba2a0e1947942d;Male;19;BTech;5.1;8.7;7.2;Medium;true;Improved
+6b1219b6f3ba2a0e1947942e;Female;26;MTech;5.9;5.8;6;Medium;true;Declined
+6b1219b6f3ba2a0e1947942f;Female;20;BTech;10.6;7.3;8.5;High;false;Improved
+6b1219b6f3ba2a0e19479430;Male;22;BTech;7.4;5.5;3.4;Medium;false;Same
+6b1219b6f3ba2a0e19479431;Female;20;BA;4.7;5.7;9.4;Medium;true;Declined
+6b1219b6f3ba2a0e19479432;Female;26;MTech;3.9;6.2;0.1;Low;true;Declined
+6b1219b6f3ba2a0e19479433;Female;26;MSc;10.8;8.9;0.1;Low;true;Improved
+6b1219b6f3ba2a0e19479434;Female;20;BA;8.6;8.9;2.7;Medium;true;Same
+6b1219b6f3ba2a0e19479435;Female;20;BA;8.3;8.5;1.2;Medium;false;Same
+6b1219b6f3ba2a0e19479436;Male;25;MA;8.1;7.1;9.1;Low;false;Declined
+6b1219b6f3ba2a0e19479437;Female;24;MTech;7.1;4.6;0.6;Medium;true;Same
+6b1219b6f3ba2a0e19479438;Female;22;MA;6.2;7.1;9.4;Low;false;Declined
+6b1219b6f3ba2a0e19479439;Female;21;BSc;8.4;5.4;1.9;High;true;Same
+6b1219b6f3ba2a0e1947943a;Male;16;Class 10;7.1;7.4;9.7;Low;false;Improved
+6b1219b6f3ba2a0e1947943b;Female;21;BSc;8.2;8.2;6.1;Low;false;Declined
+6b1219b6f3ba2a0e1947943c;Female;18;Class 11;11.9;7;9.6;High;true;Same
+6b1219b6f3ba2a0e1947943d;Female;23;MA;10.2;7.1;5.2;High;true;Same
+6b1219b6f3ba2a0e1947943e;Female;17;Class 10;8.2;8.2;4.2;Low;false;Improved
+6b1219b6f3ba2a0e1947943f;Female;19;BA;9.5;4.2;6.8;Medium;true;Same
+6b1219b6f3ba2a0e19479440;Female;20;BTech;5.9;8.8;0.9;Medium;false;Improved
+6b1219b6f3ba2a0e19479441;Male;18;Class 11;4.7;4.4;9.9;High;true;Declined
+6b1219b6f3ba2a0e19479442;Female;17;Class 10;7.8;8.8;9.3;Low;false;Declined
+6b1219b6f3ba2a0e19479443;Female;23;MSc;2.3;7.5;9.9;Medium;false;Same
+6b1219b6f3ba2a0e19479444;Male;25;MA;5.6;4.5;6.3;Low;true;Improved
+6b1219b6f3ba2a0e19479445;Male;15;Class 8;7.3;4;3.6;Medium;false;Same
+6b1219b6f3ba2a0e19479446;Male;26;MTech;4.6;6.8;0.3;Medium;true;Improved
+6b1219b6f3ba2a0e19479447;Female;23;MTech;8.1;5.2;6.7;Medium;false;Same
+6b1219b6f3ba2a0e19479448;Female;26;MA;10.3;6.1;0.2;Medium;false;Declined
+6b1219b6f3ba2a0e19479449;Male;26;MA;3.9;8.6;3.5;High;true;Improved
+6b1219b6f3ba2a0e1947944a;Female;20;BTech;2.4;7.4;9.9;Medium;false;Same
+6b1219b6f3ba2a0e1947944b;Female;17;Class 10;9.5;4.7;7.3;High;true;Improved
+6b1219b6f3ba2a0e1947944c;Male;19;Class 12;2.4;4.9;3.2;Low;true;Same
+6b1219b6f3ba2a0e1947944d;Female;22;MSc;4.4;8.5;2.1;Medium;true;Same
+6b1219b6f3ba2a0e1947944e;Male;25;MA;6.9;8.9;8.9;Medium;false;Declined
+6b1219b6f3ba2a0e1947944f;Male;23;MTech;10.7;7.8;5.1;Medium;true;Same
+6b1219b6f3ba2a0e19479450;Female;23;MSc;10.8;7.8;8.7;Medium;true;Declined
+6b1219b6f3ba2a0e19479451;Female;15;Class 8;7.7;6.2;6.7;Medium;true;Improved
+6b1219b6f3ba2a0e19479452;Male;26;MTech;4.4;4.8;8.2;Medium;false;Declined
+6b1219b6f3ba2a0e19479453;Male;21;MTech;7.3;4.8;3;Medium;true;Same
+6b1219b6f3ba2a0e19479454;Female;20;BA;6.3;8.4;3.1;Medium;true;Same
+6b1219b6f3ba2a0e19479455;Male;22;MSc;10.2;8.1;3.2;Low;false;Same
+6b1219b6f3ba2a0e19479456;Male;21;BSc;11.7;5.7;8.7;Medium;false;Improved
+6b1219b6f3ba2a0e19479457;Female;20;BTech;11.9;8;8.3;High;true;Declined
+6b1219b6f3ba2a0e19479458;Other;16;Class 10;2.4;7.8;5.9;Low;true;Improved
+6b1219b6f3ba2a0e19479459;Other;21;BSc;2.5;7.4;4.8;Low;true;Same
+6b1219b6f3ba2a0e1947945a;Male;15;Class 9;3.5;4.7;3.9;High;false;Improved
+6b1219b6f3ba2a0e1947945b;Male;23;MA;4.3;7;0.2;Low;false;Improved
+6b1219b6f3ba2a0e1947945c;Female;15;Class 8;3.1;7.6;5.8;Low;false;Improved
+6b1219b6f3ba2a0e1947945d;Female;17;Class 11;7.2;7.6;2.5;Low;false;Improved
+6b1219b6f3ba2a0e1947945e;Male;16;Class 10;9.8;4.3;1.9;Medium;false;Improved
+6b1219b6f3ba2a0e1947945f;Male;15;Class 8;4.3;7.5;0.3;Medium;true;Same
+6b1219b6f3ba2a0e19479460;Male;17;Class 10;5.8;7.7;6.4;Medium;false;Same
+6b1219b6f3ba2a0e19479461;Female;19;BSc;7.1;6.6;8.6;Medium;true;Declined
+6b1219b6f3ba2a0e19479462;Female;16;Class 10;9.7;8.4;6.2;Medium;true;Declined
+6b1219b6f3ba2a0e19479463;Female;25;MTech;2.7;4.4;4.7;Low;false;Same
+6b1219b6f3ba2a0e19479464;Male;15;Class 9;5.5;8;6.9;Medium;true;Same
+6b1219b6f3ba2a0e19479465;Female;16;Class 9;7.5;4.9;4.3;Medium;false;Declined
+6b1219b6f3ba2a0e19479466;Male;22;BSc;3;8.2;5.2;Medium;true;Declined
+6b1219b6f3ba2a0e19479467;Male;24;MSc;2.2;8.5;6.8;High;true;Declined
+6b1219b6f3ba2a0e19479468;Male;16;Class 9;3.2;8.5;6.3;Low;false;Same
+6b1219b6f3ba2a0e19479469;Male;16;Class 9;3.3;4.9;9.6;Medium;false;Declined
+6b1219b6f3ba2a0e1947946a;Male;25;MTech;11;8.1;7.6;High;false;Improved
+6b1219b6f3ba2a0e1947946b;Female;15;Class 8;11;4.4;7;Medium;true;Same
+6b1219b6f3ba2a0e1947946c;Male;25;MSc;7.5;4.4;0.8;Medium;true;Improved
+6b1219b6f3ba2a0e1947946d;Male;18;Class 12;3.4;4.4;8.1;High;true;Improved
+6b1219b6f3ba2a0e1947946e;Male;26;MTech;2.2;6.9;7.7;Medium;false;Same
+6b1219b6f3ba2a0e1947946f;Female;15;Class 8;9.8;6.2;6.5;Medium;false;Declined
+6b1219b6f3ba2a0e19479470;Other;25;MA;5.4;5.9;6.4;Medium;true;Improved
+6b1219b6f3ba2a0e19479471;Male;19;Class 12;6.9;6.1;7.2;Medium;false;Improved
+6b1219b6f3ba2a0e19479472;Male;15;Class 8;5;6.4;5.5;High;true;Declined
+6b1219b6f3ba2a0e19479473;Female;15;Class 8;9;4.8;6;High;true;Declined
+6b1219b6f3ba2a0e19479474;Male;16;Class 9;4.5;6.4;7.8;High;false;Improved
+6b1219b6f3ba2a0e19479475;Female;17;Class 11;6.4;7.9;0;Medium;true;Same
+6b1219b6f3ba2a0e19479476;Female;19;BSc;9.6;6.3;0.7;High;false;Declined
+6b1219b6f3ba2a0e19479477;Male;18;Class 11;8.3;8.4;9.5;Medium;true;Same
+6b1219b6f3ba2a0e19479478;Male;16;Class 9;11.7;7.1;3.7;Low;false;Same
+6b1219b6f3ba2a0e19479479;Female;26;MTech;11.7;7.2;3.8;Medium;true;Improved
+6b1219b6f3ba2a0e1947947a;Male;20;BA;4.3;4.1;8.4;High;true;Improved
+6b1219b6f3ba2a0e1947947b;Male;24;MA;9.5;8.9;8;Low;true;Same
+6b1219b6f3ba2a0e1947947c;Female;16;Class 10;8.8;5.4;9.9;Low;false;Declined
+6b1219b6f3ba2a0e1947947d;Male;23;MA;12;8.5;5.9;Medium;false;Improved
+6b1219b6f3ba2a0e1947947e;Male;26;MSc;10.6;8.1;7.6;Medium;true;Improved
+6b1219b6f3ba2a0e1947947f;Female;23;MSc;9.5;8.2;8.6;Low;false;Same
+6b1219b6f3ba2a0e19479480;Male;15;Class 9;5.8;6.4;1.8;Low;false;Declined
+6b1219b6f3ba2a0e19479481;Female;15;Class 8;2.2;5.6;5.8;Medium;true;Improved
+6b1219b6f3ba2a0e19479482;Female;18;Class 11;3.4;8.7;2.6;Low;false;Same
+6b1219b6f3ba2a0e19479483;Female;25;MA;2.5;4.3;3.6;High;true;Declined
+6b1219b6f3ba2a0e19479484;Male;20;BA;3.6;6.8;7.1;Medium;false;Declined
+6b1219b6f3ba2a0e19479485;Female;26;MSc;6.1;4.2;4.5;Low;false;Declined
+6b1219b6f3ba2a0e19479486;Male;20;BA;2.4;5.3;0.6;Low;false;Improved
+6b1219b6f3ba2a0e19479487;Male;15;Class 9;2.5;5.1;1;Low;false;Declined
+6b1219b6f3ba2a0e19479488;Female;22;MSc;9.2;6.4;2;Low;true;Same
+6b1219b6f3ba2a0e19479489;Male;18;Class 11;5;6.5;9.4;Medium;true;Same
+6b1219b6f3ba2a0e1947948a;Female;18;Class 11;2;4.1;0.1;Low;true;Declined
+6b1219b6f3ba2a0e1947948b;Other;23;MTech;10.4;6.1;7.7;High;true;Declined
+6b1219b6f3ba2a0e1947948c;Female;22;MTech;11.7;4.8;9.6;Low;true;Declined
+6b1219b6f3ba2a0e1947948d;Female;20;BA;5.8;7.8;7.6;Low;false;Same
+6b1219b6f3ba2a0e1947948e;Male;26;MA;2.2;8.4;8.9;Medium;true;Same
+6b1219b6f3ba2a0e1947948f;Male;24;MTech;9.5;5;6.6;Low;true;Same
+6b1219b6f3ba2a0e19479490;Female;23;MSc;9.6;5.2;9.5;Medium;false;Declined
+6b1219b6f3ba2a0e19479491;Male;23;MSc;11.2;4;2.4;Low;true;Same
+6b1219b6f3ba2a0e19479492;Female;19;BTech;7;4.6;5.8;Medium;false;Declined
+6b1219b6f3ba2a0e19479493;Female;17;Class 10;5.1;8.5;8.1;Medium;false;Improved
+6b1219b6f3ba2a0e19479494;Male;18;Class 11;8.1;6.8;7.4;Medium;true;Declined
+6b1219b6f3ba2a0e19479495;Male;19;BSc;11.6;6.3;2.9;High;false;Improved
+6b1219b6f3ba2a0e19479496;Female;18;Class 12;2.1;8.3;1.6;Medium;false;Same
+6b1219b6f3ba2a0e19479497;Male;17;Class 10;3.9;6;9.6;Medium;false;Improved
+6b1219b6f3ba2a0e19479498;Female;26;MSc;9.4;5.9;7.3;High;true;Declined
+6b1219b6f3ba2a0e19479499;Other;18;Class 12;10.9;5;4.8;Low;true;Same
+6b1219b6f3ba2a0e1947949a;Female;24;MTech;5.7;7;5.5;Medium;false;Same
+6b1219b6f3ba2a0e1947949b;Male;18;Class 11;4.2;7.6;3.4;Low;false;Same
+6b1219b6f3ba2a0e1947949c;Female;16;Class 9;8.7;8.3;2.1;Low;false;Improved
+6b1219b6f3ba2a0e1947949d;Female;19;BSc;7;4.5;9.7;Medium;true;Same
+6b1219b6f3ba2a0e1947949e;Male;26;MA;5.2;7.8;6.4;Medium;true;Declined
+6b1219b6f3ba2a0e1947949f;Male;17;Class 10;4.6;8.7;9.5;Medium;true;Same
+6b1219b6f3ba2a0e194794a0;Male;21;BTech;11.2;5.4;3.6;Medium;true;Improved
+6b1219b6f3ba2a0e194794a1;Male;26;MA;2.4;7.5;1;Low;false;Declined
+6b1219b6f3ba2a0e194794a2;Male;19;BSc;3.8;5.3;1.9;Low;true;Improved
+6b1219b6f3ba2a0e194794a3;Male;21;MTech;9.9;8.2;4.6;Medium;true;Improved
+6b1219b6f3ba2a0e194794a4;Female;24;MTech;11.4;7.2;7.7;Low;false;Improved
+6b1219b6f3ba2a0e194794a5;Female;22;BTech;9.8;8.3;8.2;Medium;true;Same
+6b1219b6f3ba2a0e194794a6;Male;26;MTech;5.8;4.8;3.2;Medium;true;Same
+6b1219b6f3ba2a0e194794a7;Male;20;BA;2.1;7.9;8.2;Medium;false;Same
+6b1219b6f3ba2a0e194794a8;Male;18;Class 12;5.6;4.5;1.9;Low;true;Improved
+6b1219b6f3ba2a0e194794a9;Other;20;BSc;2.5;5.7;9.5;Medium;true;Same
+6b1219b6f3ba2a0e194794aa;Female;21;BSc;8.3;6.7;9.4;Medium;true;Same
+6b1219b6f3ba2a0e194794ab;Male;20;BTech;9.3;4.1;9;Low;false;Same
+6b1219b6f3ba2a0e194794ac;Other;17;Class 11;2.1;7.8;2.2;Medium;true;Declined
+6b1219b6f3ba2a0e194794ad;Male;22;BTech;6;6.4;0.6;High;true;Same
+6b1219b6f3ba2a0e194794ae;Female;19;Class 12;4.8;5.5;6.4;Medium;true;Declined
+6b1219b6f3ba2a0e194794af;Male;23;MTech;5.1;5.2;0.6;Medium;true;Improved
+6b1219b6f3ba2a0e194794b0;Male;25;MA;10.6;6.9;0;Low;true;Same
+6b1219b6f3ba2a0e194794b1;Female;22;MSc;2.1;8.3;8.6;Medium;true;Improved
+6b1219b6f3ba2a0e194794b2;Male;20;BSc;2.9;8.1;5.4;Low;true;Declined
+6b1219b6f3ba2a0e194794b3;Female;15;Class 8;3.3;6.8;1.6;Low;true;Improved
+6b1219b6f3ba2a0e194794b4;Male;22;BSc;6.5;6.8;5.1;Medium;true;Same
+6b1219b6f3ba2a0e194794b5;Male;15;Class 8;7.6;5.4;7.7;Medium;true;Declined
+6b1219b6f3ba2a0e194794b6;Female;25;MTech;11.8;4.2;2.5;Low;false;Declined
+6b1219b6f3ba2a0e194794b7;Male;21;MTech;4.8;6.8;2.8;Medium;false;Declined
+6b1219b6f3ba2a0e194794b8;Female;18;Class 11;6.4;4.6;9.9;Medium;true;Declined
+6b1219b6f3ba2a0e194794b9;Male;21;MTech;7.2;5.8;2.2;Medium;false;Declined
+6b1219b6f3ba2a0e194794ba;Other;22;BSc;5.6;5.2;1.5;Medium;false;Declined
+6b1219b6f3ba2a0e194794bb;Female;20;BTech;3;4.8;3.7;Medium;true;Declined
+6b1219b6f3ba2a0e194794bc;Female;17;Class 10;6.9;8;1;Medium;true;Same
+6b1219b6f3ba2a0e194794bd;Male;24;MSc;2.5;8.8;5.7;High;true;Same
+6b1219b6f3ba2a0e194794be;Female;19;Class 12;2.4;4.6;5;High;false;Same
+6b1219b6f3ba2a0e194794bf;Female;24;MTech;10.6;7.4;7.7;Low;true;Same
+6b1219b6f3ba2a0e194794c0;Male;24;MTech;8.9;8.6;2.8;Medium;true;Improved
+6b1219b6f3ba2a0e194794c1;Male;15;Class 9;10;8.3;3.8;Low;false;Same
+6b1219b6f3ba2a0e194794c2;Female;22;BSc;11.1;6.7;4;Medium;false;Improved
+6b1219b6f3ba2a0e194794c3;Male;22;MSc;6.4;4.3;2.2;High;false;Improved
+6b1219b6f3ba2a0e194794c4;Male;20;BSc;4.1;7.1;3.3;High;false;Improved
+6b1219b6f3ba2a0e194794c5;Male;15;Class 8;8.4;5.8;0.6;Low;true;Improved
+6b1219b6f3ba2a0e194794c6;Female;19;BSc;7.3;5.9;3.8;Low;true;Improved
+6b1219b6f3ba2a0e194794c7;Male;22;BSc;8.9;4.4;1.7;High;false;Same
+6b1219b6f3ba2a0e194794c8;Female;26;MTech;5.8;6.9;4.6;High;true;Same
+6b1219b6f3ba2a0e194794c9;Male;16;Class 10;11.5;4.1;6.4;Medium;false;Improved
+6b1219b6f3ba2a0e194794ca;Female;17;Class 11;10.5;8.4;0.7;Low;false;Improved
+6b1219b6f3ba2a0e194794cb;Male;21;BSc;4.4;6.3;2.6;Medium;false;Declined
+6b1219b6f3ba2a0e194794cc;Female;17;Class 10;8.9;7;8.8;Medium;true;Same
+6b1219b6f3ba2a0e194794cd;Male;18;Class 12;8.4;8;7.4;Medium;false;Same
+6b1219b6f3ba2a0e194794ce;Male;15;Class 9;10.9;5.1;7.6;Medium;true;Improved
+6b1219b6f3ba2a0e194794cf;Male;25;MTech;6.9;4.9;3.8;Medium;false;Same
+6b1219b6f3ba2a0e194794d0;Female;16;Class 10;2.1;6.1;4.3;Low;false;Declined
+6b1219b6f3ba2a0e194794d1;Male;23;MTech;4.6;6.6;4.6;Medium;false;Same
+6b1219b6f3ba2a0e194794d2;Female;25;MTech;10;8;1.1;Low;false;Declined
+6b1219b6f3ba2a0e194794d3;Male;24;MA;6.6;6.3;8.3;Low;true;Declined
+6b1219b6f3ba2a0e194794d4;Female;18;Class 11;3.6;6.6;8.4;Medium;false;Improved
+6b1219b6f3ba2a0e194794d5;Male;23;MA;5.1;4.2;7.4;Medium;false;Improved
+6b1219b6f3ba2a0e194794d6;Male;22;BSc;2.8;4.6;5.7;Low;false;Same
+6b1219b6f3ba2a0e194794d7;Female;22;MTech;10.8;6.6;9.9;High;false;Same
+6b1219b6f3ba2a0e194794d8;Female;24;MTech;6.9;5;4.9;Medium;true;Same
+6b1219b6f3ba2a0e194794d9;Male;20;BA;5.2;6;7.8;High;false;Same
+6b1219b6f3ba2a0e194794da;Male;16;Class 10;4.8;7.3;8.2;Medium;false;Same
+6b1219b6f3ba2a0e194794db;Male;18;Class 11;2.6;5.8;3.5;Medium;false;Improved
+6b1219b6f3ba2a0e194794dc;Male;25;MA;2.9;4.6;9.7;Medium;true;Declined
+6b1219b6f3ba2a0e194794dd;Male;19;BSc;6.7;5.2;9.5;Medium;false;Improved
+6b1219b6f3ba2a0e194794de;Female;19;BTech;9.7;6.7;7.4;High;true;Same
+6b1219b6f3ba2a0e194794df;Female;15;Class 8;4.5;4.3;4.8;Medium;true;Declined
+6b1219b6f3ba2a0e194794e0;Male;24;MSc;9.3;6.9;8.6;Low;false;Improved
+6b1219b6f3ba2a0e194794e1;Female;24;MTech;7.6;7.5;2.3;Medium;false;Improved
+6b1219b6f3ba2a0e194794e2;Male;16;Class 10;3.5;6;9.8;Medium;false;Same
+6b1219b6f3ba2a0e194794e3;Female;19;BTech;2.5;8.2;3;Low;true;Improved
+6b1219b6f3ba2a0e194794e4;Male;19;Class 12;4.2;7.3;2.8;Medium;true;Declined
+6b1219b6f3ba2a0e194794e5;Female;21;MTech;5.7;4;6.7;Medium;true;Improved
+6b1219b6f3ba2a0e194794e6;Female;21;MSc;8.9;6.1;2.9;Low;false;Declined
+6b1219b6f3ba2a0e194794e7;Male;25;MA;4.7;7.4;0.1;Low;false;Same
+6b1219b6f3ba2a0e194794e8;Male;24;MSc;7.1;6.1;2.6;Medium;true;Same
+6b1219b6f3ba2a0e194794e9;Male;15;Class 9;10;6.2;2.2;High;true;Declined
+6b1219b6f3ba2a0e194794ea;Male;24;MTech;2;5.1;6.8;Low;true;Same
+6b1219b6f3ba2a0e194794eb;Male;15;Class 8;8.1;8;0.4;Low;false;Declined
+6b1219b6f3ba2a0e194794ec;Male;17;Class 11;2.1;8.3;4.9;Medium;false;Same
+6b1219b6f3ba2a0e194794ed;Male;24;MSc;7.8;8.6;10;Medium;false;Declined
+6b1219b6f3ba2a0e194794ee;Male;26;MTech;7.4;6.5;6.5;Medium;false;Same
+6b1219b6f3ba2a0e194794ef;Female;18;Class 12;4.5;8.9;6.2;Low;true;Improved
+6b1219b6f3ba2a0e194794f0;Male;23;MSc;11.1;7.1;8.8;Low;true;Declined
+6b1219b6f3ba2a0e194794f1;Female;24;MA;2.7;5;1.1;Medium;true;Declined
+6b1219b6f3ba2a0e194794f2;Female;23;MA;4.6;6.6;3.3;Medium;false;Improved
+6b1219b6f3ba2a0e194794f3;Male;22;MA;11.9;8.8;5.2;Medium;true;Same
+6b1219b6f3ba2a0e194794f4;Male;17;Class 10;10.4;5.6;4.3;Low;false;Same
+6b1219b6f3ba2a0e194794f5;Female;21;BA;2.8;4.8;1.1;High;false;Improved
+6b1219b6f3ba2a0e194794f6;Male;18;Class 12;7.4;5.2;3.1;Low;true;Same
+6b1219b6f3ba2a0e194794f7;Female;15;Class 8;7.5;5.2;9.4;Medium;true;Same
+6b1219b6f3ba2a0e194794f8;Male;23;MSc;2.8;7.2;8.1;Low;false;Improved
+6b1219b6f3ba2a0e194794f9;Male;19;Class 12;5.8;5.4;9.3;Medium;false;Same
+6b1219b6f3ba2a0e194794fa;Other;19;BTech;9.9;6.3;3.8;Medium;false;Declined
+6b1219b6f3ba2a0e194794fb;Other;20;BTech;6.3;5.6;1.7;Medium;false;Declined
+6b1219b6f3ba2a0e194794fc;Female;26;MTech;6.7;7;5;Low;false;Improved
+6b1219b6f3ba2a0e194794fd;Other;15;Class 8;3.7;6.5;2.7;Medium;true;Declined
+6b1219b6f3ba2a0e194794fe;Female;22;BSc;5.7;4.1;9.8;Medium;false;Declined
+6b1219b6f3ba2a0e194794ff;Female;25;MA;4.7;5.6;3.9;Medium;true;Improved
+6b1219b6f3ba2a0e19479500;Male;17;Class 10;11;5.1;1.1;Medium;false;Same
+6b1219b6f3ba2a0e19479501;Male;19;Class 12;3.1;8.7;7.2;Medium;false;Same
+6b1219b6f3ba2a0e19479502;Male;26;MSc;10.4;5.9;5.8;High;true;Improved
+6b1219b6f3ba2a0e19479503;Other;22;MA;5.6;6;3.8;High;true;Improved
+6b1219b6f3ba2a0e19479504;Male;21;MSc;7.9;4.1;6.9;Medium;false;Same
+6b1219b6f3ba2a0e19479505;Female;25;MA;5.2;5.5;5.8;Medium;true;Same
+6b1219b6f3ba2a0e19479506;Male;17;Class 11;7.4;7.5;9.6;Medium;true;Improved
+6b1219b6f3ba2a0e19479507;Male;17;Class 10;9.7;7.7;9;Medium;true;Same
+6b1219b6f3ba2a0e19479508;Male;21;BSc;6;7.2;0.3;Low;true;Same
+6b1219b6f3ba2a0e19479509;Male;23;MSc;3;5.6;6.7;Medium;false;Declined
+6b1219b6f3ba2a0e1947950a;Male;21;BA;9.5;4.4;6.2;Medium;true;Improved
+6b1219b6f3ba2a0e1947950b;Male;23;MTech;6.6;5.6;6;Medium;true;Improved
+6b1219b6f3ba2a0e1947950c;Male;24;MTech;8.8;5.5;2.2;High;true;Same
+6b1219b6f3ba2a0e1947950d;Female;24;MSc;7.7;7;3.2;Low;false;Same
+6b1219b6f3ba2a0e1947950e;Other;19;Class 12;6.3;6;9.1;Low;false;Declined
+6b1219b6f3ba2a0e1947950f;Male;16;Class 9;3.3;8.5;4;Low;false;Declined
+6b1219b6f3ba2a0e19479510;Male;15;Class 8;9;7.3;7.9;Low;true;Same
+6b1219b6f3ba2a0e19479511;Female;20;BSc;7.8;8.3;3.2;Medium;true;Same
+6b1219b6f3ba2a0e19479512;Female;26;MTech;8;6.2;5.3;Low;true;Same
+6b1219b6f3ba2a0e19479513;Male;24;MTech;2;8;8.1;High;true;Same
+6b1219b6f3ba2a0e19479514;Male;17;Class 11;3.9;7.6;10;Medium;true;Declined
+6b1219b6f3ba2a0e19479515;Male;17;Class 10;6.9;6.7;4.6;Medium;true;Same
+6b1219b6f3ba2a0e19479516;Male;22;BSc;2.5;4.3;0.8;Low;true;Same
+6b1219b6f3ba2a0e19479517;Male;23;MTech;2.6;5.9;2.2;Medium;false;Declined
+6b1219b6f3ba2a0e19479518;Male;25;MSc;9.1;4.1;3.9;Medium;true;Improved
+6b1219b6f3ba2a0e19479519;Male;15;Class 9;4.7;6.8;9.5;Low;false;Declined
+6b1219b6f3ba2a0e1947951a;Male;26;MTech;2.2;7;7.9;Low;false;Improved
+6b1219b6f3ba2a0e1947951b;Male;19;BSc;11.5;4.4;1.1;High;true;Declined
+6b1219b6f3ba2a0e1947951c;Female;26;MSc;6.6;6.3;2.6;Low;false;Same
+6b1219b6f3ba2a0e1947951d;Male;15;Class 8;6.3;5.5;7.3;Low;true;Improved
+6b1219b6f3ba2a0e1947951e;Male;22;BSc;2.3;4.4;2.9;Medium;true;Same
+6b1219b6f3ba2a0e1947951f;Female;22;BSc;8.8;8.9;3.8;Medium;true;Same
+6b1219b6f3ba2a0e19479520;Female;15;Class 8;10.3;5.9;6.6;Medium;false;Same
+6b1219b6f3ba2a0e19479521;Female;15;Class 8;4;6.3;3.9;Medium;true;Improved
+6b1219b6f3ba2a0e19479522;Female;25;MA;11.8;6.2;1.6;High;false;Same
+6b1219b6f3ba2a0e19479523;Male;24;MTech;9.3;7.5;2.9;Medium;false;Declined
+6b1219b6f3ba2a0e19479524;Female;26;MTech;6.5;6.4;8.6;Low;true;Same
+6b1219b6f3ba2a0e19479525;Male;23;MTech;9.1;5.7;6.9;Medium;false;Declined
+6b1219b6f3ba2a0e19479526;Female;21;BTech;11.2;8.8;2.7;Low;true;Same
+6b1219b6f3ba2a0e19479527;Female;21;BSc;4.5;8.7;1.3;Medium;false;Declined
+6b1219b6f3ba2a0e19479528;Female;22;BSc;2.2;6.5;8.9;Low;true;Improved
+6b1219b6f3ba2a0e19479529;Other;25;MA;8.9;8.8;6.3;Medium;false;Same
+6b1219b6f3ba2a0e1947952a;Male;15;Class 9;9.9;4.1;8.6;Medium;false;Same
+6b1219b6f3ba2a0e1947952b;Male;24;MSc;8.3;5.5;2.8;Medium;true;Same
+6b1219b6f3ba2a0e1947952c;Female;24;MSc;2.9;7.1;2.9;Medium;true;Same
+6b1219b6f3ba2a0e1947952d;Male;25;MA;4.3;6.7;5.5;Medium;false;Improved
+6b1219b6f3ba2a0e1947952e;Male;16;Class 9;9.1;5.1;5;Medium;true;Same
+6b1219b6f3ba2a0e1947952f;Male;18;Class 11;2;5.7;7.7;Medium;false;Improved
+6b1219b6f3ba2a0e19479530;Female;16;Class 9;5.1;6.9;7.7;Low;false;Improved
+6b1219b6f3ba2a0e19479531;Female;22;BSc;3.7;7.1;3.5;Low;true;Same
+6b1219b6f3ba2a0e19479532;Female;25;MTech;5.3;4.4;1.3;Medium;true;Same
+6b1219b6f3ba2a0e19479533;Male;19;Class 12;10.9;4.5;1.3;Low;true;Same
+6b1219b6f3ba2a0e19479534;Male;24;MA;10;5.7;1.5;Medium;false;Declined
+6b1219b6f3ba2a0e19479535;Male;26;MSc;3.8;5.9;2.8;Medium;false;Same
+6b1219b6f3ba2a0e19479536;Female;21;MTech;9.7;7;1.4;Low;true;Same
+6b1219b6f3ba2a0e19479537;Female;17;Class 10;8.1;4.1;8.9;Medium;false;Declined
+6b1219b6f3ba2a0e19479538;Male;26;MTech;7.9;6.9;2.4;Medium;false;Declined
+6b1219b6f3ba2a0e19479539;Male;21;BSc;4.2;4.3;8.9;Medium;true;Same
+6b1219b6f3ba2a0e1947953a;Female;26;MA;9;5.6;3.3;Low;true;Same
+6b1219b6f3ba2a0e1947953b;Male;16;Class 9;11;8.5;8;Low;false;Declined
+6b1219b6f3ba2a0e1947953c;Female;18;Class 11;10.1;5.1;8.4;Medium;false;Improved
+6b1219b6f3ba2a0e1947953d;Female;26;MTech;6.9;8.4;5.7;High;true;Same
+6b1219b6f3ba2a0e1947953e;Female;23;MA;5.3;6.5;1.9;Medium;true;Same
+6b1219b6f3ba2a0e1947953f;Male;22;MTech;3.6;5.6;4.1;Medium;false;Declined
+6b1219b6f3ba2a0e19479540;Female;15;Class 8;4.3;7.5;7.9;Medium;false;Improved
+6b1219b6f3ba2a0e19479541;Male;25;MSc;4;6.6;3.5;Medium;false;Same
+6b1219b6f3ba2a0e19479542;Female;19;BA;2.8;7.4;1.7;Low;true;Improved
+6b1219b6f3ba2a0e19479543;Male;15;Class 9;7.2;8.2;3.6;Medium;true;Improved
+6b1219b6f3ba2a0e19479544;Female;20;BTech;7.2;6.4;7.2;Medium;false;Improved
+6b1219b6f3ba2a0e19479545;Male;22;MSc;11.1;7.6;6;Medium;true;Same
+6b1219b6f3ba2a0e19479546;Male;16;Class 9;11.1;8.4;9.6;Medium;true;Improved
+6b1219b6f3ba2a0e19479547;Female;25;MA;2;8.8;6.8;Low;false;Same
+6b1219b6f3ba2a0e19479548;Male;18;Class 12;5.8;6.8;4.4;Low;false;Same
+6b1219b6f3ba2a0e19479549;Female;19;BTech;5.5;4.6;8;High;false;Declined
+6b1219b6f3ba2a0e1947954a;Male;23;MA;11.2;8.2;4.8;Low;true;Improved
+6b1219b6f3ba2a0e1947954b;Female;20;BA;6.8;5.2;1.5;Medium;false;Improved
+6b1219b6f3ba2a0e1947954c;Female;24;MTech;9.5;8.6;4.4;Low;true;Declined
+6b1219b6f3ba2a0e1947954d;Female;22;MTech;7.2;8.2;9.3;Medium;true;Improved
+6b1219b6f3ba2a0e1947954e;Other;16;Class 10;4;8.9;6;High;false;Same
+6b1219b6f3ba2a0e1947954f;Female;17;Class 10;4.8;8.2;1.9;Low;false;Same
+6b1219b6f3ba2a0e19479550;Female;19;BTech;2.6;6.7;7.6;Medium;true;Same
+6b1219b6f3ba2a0e19479551;Female;24;MSc;4.6;6.3;1.6;Medium;false;Improved
+6b1219b6f3ba2a0e19479552;Other;16;Class 10;8;4.3;9.8;Medium;true;Improved
+6b1219b6f3ba2a0e19479553;Male;22;MTech;7.9;7;3.8;Medium;false;Improved
+6b1219b6f3ba2a0e19479554;Female;21;BTech;11.6;6.2;5.7;Medium;false;Same
+6b1219b6f3ba2a0e19479555;Female;15;Class 8;9.9;6.9;2.5;Medium;false;Same
+6b1219b6f3ba2a0e19479556;Female;16;Class 10;7;5.3;6.3;Low;true;Same
+6b1219b6f3ba2a0e19479557;Male;20;BTech;6.9;4.2;8.5;Low;false;Declined
+6b1219b6f3ba2a0e19479558;Female;24;MA;5.4;7;8.3;High;false;Improved
+6b1219b6f3ba2a0e19479559;Female;24;MSc;4.5;8.4;6.4;Low;false;Same
+6b1219b6f3ba2a0e1947955a;Male;23;MA;9.7;7.8;3.2;Low;false;Same
+6b1219b6f3ba2a0e1947955b;Male;26;MTech;4.8;7.5;4.7;Medium;false;Same
+6b1219b6f3ba2a0e1947955c;Other;20;BSc;6.2;6.4;7.8;Medium;true;Declined
+6b1219b6f3ba2a0e1947955d;Male;15;Class 9;9.4;5.6;2.7;Low;true;Same
+6b1219b6f3ba2a0e1947955e;Female;24;MA;4.4;5.3;3.8;Medium;true;Improved
+6b1219b6f3ba2a0e1947955f;Female;26;MTech;9.5;6.6;4.5;Medium;false;Same
+6b1219b6f3ba2a0e19479560;Male;19;BA;2.1;6.7;6.8;Low;false;Declined
+6b1219b6f3ba2a0e19479561;Female;24;MA;2.3;8;5.8;High;true;Same
+6b1219b6f3ba2a0e19479562;Female;22;MTech;11.7;4.4;1.9;High;true;Improved
+6b1219b6f3ba2a0e19479563;Male;23;MA;11.5;6.9;9.9;Medium;false;Declined
+6b1219b6f3ba2a0e19479564;Other;23;MA;6.1;8.4;5.3;High;false;Same
+6b1219b6f3ba2a0e19479565;Female;19;BTech;5.2;6.8;9.2;Low;true;Declined
+6b1219b6f3ba2a0e19479566;Female;22;MSc;3.6;4.6;3.2;Medium;false;Improved
+6b1219b6f3ba2a0e19479567;Male;25;MA;5.4;5.1;7;Medium;true;Declined
+6b1219b6f3ba2a0e19479568;Female;26;MA;8.3;4.2;9.9;Medium;false;Declined
+6b1219b6f3ba2a0e19479569;Female;17;Class 11;9.5;5.7;0.3;Low;true;Improved
+6b1219b6f3ba2a0e1947956a;Female;26;MSc;10.1;4.9;5.8;Medium;false;Improved
+6b1219b6f3ba2a0e1947956b;Female;17;Class 10;11.9;5.3;5.3;Medium;false;Same
+6b1219b6f3ba2a0e1947956c;Male;25;MSc;8.3;6.5;6.8;Low;false;Improved
+6b1219b6f3ba2a0e1947956d;Female;16;Class 10;11.7;6.7;1;Medium;false;Declined
+6b1219b6f3ba2a0e1947956e;Male;16;Class 10;3;4.5;3.1;Medium;true;Declined
+6b1219b6f3ba2a0e1947956f;Male;22;BSc;7.5;5.3;2.7;Low;false;Improved
+6b1219b6f3ba2a0e19479570;Female;21;MTech;9.4;4;9;Low;false;Improved
+6b1219b6f3ba2a0e19479571;Female;18;Class 11;7.1;5.9;5.4;Low;false;Improved
+6b1219b6f3ba2a0e19479572;Female;26;MA;9.1;7.1;3.5;Medium;false;Improved
+6b1219b6f3ba2a0e19479573;Male;21;MA;9.7;4.2;5.9;High;true;Improved
+6b1219b6f3ba2a0e19479574;Male;21;BSc;7.4;5.8;0.7;Medium;false;Same
+6b1219b6f3ba2a0e19479575;Male;20;BTech;4.8;4.5;1.6;Medium;false;Declined
+6b1219b6f3ba2a0e19479576;Female;17;Class 11;7.3;9;4.3;Medium;true;Improved
+6b1219b6f3ba2a0e19479577;Female;17;Class 11;4;8.3;5.8;Low;true;Declined
+6b1219b6f3ba2a0e19479578;Female;22;MSc;5.7;4.9;3.4;Medium;false;Same
+6b1219b6f3ba2a0e19479579;Female;18;Class 12;6.2;4.3;0.6;Low;false;Same
+6b1219b6f3ba2a0e1947957a;Other;22;BTech;5.3;5.8;5.5;Low;false;Same
+6b1219b6f3ba2a0e1947957b;Male;19;BTech;10.5;4.7;7.1;High;true;Declined
+6b1219b6f3ba2a0e1947957c;Female;21;BA;10.3;8;2;High;true;Improved
+6b1219b6f3ba2a0e1947957d;Male;23;MA;6.9;7.5;7.9;High;true;Same
+6b1219b6f3ba2a0e1947957e;Male;15;Class 9;5.6;8.8;5.2;Medium;true;Improved
+6b1219b6f3ba2a0e1947957f;Female;15;Class 9;4.9;5.2;1.4;Medium;true;Improved
+6b1219b6f3ba2a0e19479580;Male;23;MA;5.5;8.2;6.4;Low;false;Declined
+6b1219b6f3ba2a0e19479581;Male;15;Class 9;11.8;8.7;8.9;Medium;false;Same
+6b1219b6f3ba2a0e19479582;Male;19;BTech;10.1;6.7;9.4;Low;true;Declined
+6b1219b6f3ba2a0e19479583;Male;24;MA;9.6;6.1;3.3;Low;false;Declined
+6b1219b6f3ba2a0e19479584;Female;18;Class 12;9.8;8.2;1.9;Medium;false;Improved
+6b1219b6f3ba2a0e19479585;Female;18;Class 12;3.2;7.9;0.7;Medium;true;Improved
+6b1219b6f3ba2a0e19479586;Male;17;Class 10;2;5.8;5.9;Low;true;Declined
+6b1219b6f3ba2a0e19479587;Female;16;Class 10;11.8;6.6;8.8;Medium;false;Same
+6b1219b6f3ba2a0e19479588;Female;22;MSc;6.3;5.9;6.7;High;false;Same
+6b1219b6f3ba2a0e19479589;Female;26;MSc;8.5;5;9.7;Medium;true;Declined
+6b1219b6f3ba2a0e1947958a;Male;26;MTech;11;6.4;0.1;Low;true;Same
+6b1219b6f3ba2a0e1947958b;Male;16;Class 10;6.3;7.8;3.7;Medium;true;Declined
+6b1219b6f3ba2a0e1947958c;Male;19;BA;8.3;7.9;1.2;Medium;true;Declined
+6b1219b6f3ba2a0e1947958d;Female;19;BSc;5.2;7.2;9.5;Medium;true;Improved
+6b1219b6f3ba2a0e1947958e;Female;20;BA;11.8;8.6;8.3;Medium;false;Same
+6b1219b6f3ba2a0e1947958f;Female;25;MTech;4;8;4.9;Medium;true;Declined
+6b1219b6f3ba2a0e19479590;Female;24;MA;9.1;4;6.3;Medium;true;Same
+6b1219b6f3ba2a0e19479591;Male;15;Class 9;9.8;5.8;7.3;Medium;false;Improved
+6b1219b6f3ba2a0e19479592;Female;17;Class 10;7.9;5.6;4.2;Medium;false;Declined
+6b1219b6f3ba2a0e19479593;Female;21;BSc;9.2;8.9;8.7;Medium;true;Improved
+6b1219b6f3ba2a0e19479594;Female;20;BSc;8.3;5.8;3.1;Medium;false;Improved
+6b1219b6f3ba2a0e19479595;Female;25;MSc;12;7.6;0.6;Low;false;Same
+6b1219b6f3ba2a0e19479596;Male;17;Class 11;11.4;7.1;5.1;Medium;false;Declined
+6b1219b6f3ba2a0e19479597;Male;21;MA;10.9;5.4;6.1;Low;false;Improved
+6b1219b6f3ba2a0e19479598;Male;22;MTech;4.8;6.7;1.6;Medium;false;Improved
+6b1219b6f3ba2a0e19479599;Male;19;BTech;2.8;6;0.2;Low;true;Improved
+6b1219b6f3ba2a0e1947959a;Other;26;MA;8;8;8.9;Low;false;Same
+6b1219b6f3ba2a0e1947959b;Male;21;BSc;9.5;7.9;8.8;Medium;true;Same
+6b1219b6f3ba2a0e1947959c;Female;18;Class 12;5.7;7;3.5;Low;false;Improved
+6b1219b6f3ba2a0e1947959d;Female;23;MA;7.3;5.6;4.4;Low;true;Same
+6b1219b6f3ba2a0e1947959e;Male;16;Class 10;7.8;6.3;1.6;Medium;true;Declined
+6b1219b6f3ba2a0e1947959f;Other;22;BTech;6.2;4.1;7;Low;false;Declined
+6b1219b6f3ba2a0e194795a0;Female;18;Class 12;9.8;7.9;2.4;Medium;false;Improved
+6b1219b6f3ba2a0e194795a1;Female;21;MA;9.6;4.1;8.3;Low;true;Same
+6b1219b6f3ba2a0e194795a2;Female;16;Class 10;6.9;5.4;9.2;Low;false;Declined
+6b1219b6f3ba2a0e194795a3;Male;24;MA;8.2;6.8;0.4;Low;true;Improved
+6b1219b6f3ba2a0e194795a4;Female;18;Class 11;2.7;6.1;1.9;Medium;true;Declined
+6b1219b6f3ba2a0e194795a5;Female;17;Class 11;4.4;5.5;8.4;Medium;true;Same
+6b1219b6f3ba2a0e194795a6;Male;15;Class 9;8.1;6.4;5.6;Medium;true;Declined
+6b1219b6f3ba2a0e194795a7;Male;26;MTech;3.2;7.9;7.3;High;true;Improved
+6b1219b6f3ba2a0e194795a8;Male;20;BSc;9.2;4.9;7.4;Low;true;Declined
+6b1219b6f3ba2a0e194795a9;Male;21;BA;7.4;4.3;3.2;Low;true;Same
+6b1219b6f3ba2a0e194795aa;Male;24;MA;3.8;4;1.8;Low;true;Improved
+6b1219b6f3ba2a0e194795ab;Female;25;MTech;9.9;5.4;4.6;Medium;false;Improved
+6b1219b6f3ba2a0e194795ac;Female;23;MSc;4.8;5.8;7;Low;true;Improved
+6b1219b6f3ba2a0e194795ad;Other;19;BSc;9.7;6.9;5.7;Medium;true;Declined
+6b1219b6f3ba2a0e194795ae;Male;22;BSc;9;6.6;3.3;Low;true;Declined
+6b1219b6f3ba2a0e194795af;Female;25;MTech;9.5;6.7;4.8;Medium;true;Declined
+6b1219b6f3ba2a0e194795b0;Female;23;MSc;4.5;8.9;7;High;false;Same
+6b1219b6f3ba2a0e194795b1;Female;21;MA;7;7.6;0.4;Low;false;Same
+6b1219b6f3ba2a0e194795b2;Male;21;MTech;11;8.3;0.2;Low;false;Improved
+6b1219b6f3ba2a0e194795b3;Female;21;MSc;8.7;8.9;7.2;Low;true;Same
+6b1219b6f3ba2a0e194795b4;Male;15;Class 9;9.9;7.9;8.6;Medium;true;Improved
+6b1219b6f3ba2a0e194795b5;Female;21;MA;10.3;4.9;3.1;Medium;true;Declined
+6b1219b6f3ba2a0e194795b6;Female;25;MA;4.9;6.1;7.7;High;true;Declined
+6b1219b6f3ba2a0e194795b7;Female;18;Class 11;10.6;4.2;8.4;Medium;false;Same
+6b1219b6f3ba2a0e194795b8;Male;18;Class 11;8.8;4.7;7.6;Low;true;Improved
+6b1219b6f3ba2a0e194795b9;Male;20;BTech;7;4;4;Low;false;Same
+6b1219b6f3ba2a0e194795ba;Female;22;MA;6.5;5.1;2.4;Low;false;Same
+6b1219b6f3ba2a0e194795bb;Other;21;BTech;9.8;8.2;9.1;Low;false;Same
+6b1219b6f3ba2a0e194795bc;Male;16;Class 10;9.6;5;3.4;Medium;false;Same
+6b1219b6f3ba2a0e194795bd;Female;22;BSc;11.6;7.3;6.2;High;true;Improved
+6b1219b6f3ba2a0e194795be;Female;20;BSc;4.4;7.8;7.5;Medium;false;Same
+6b1219b6f3ba2a0e194795bf;Female;18;Class 12;4.4;4.8;9.9;Medium;false;Same
+6b1219b6f3ba2a0e194795c0;Female;16;Class 10;5.7;5.8;9.7;Medium;true;Declined
+6b1219b6f3ba2a0e194795c1;Female;23;MTech;9.9;5.7;9.5;Low;false;Improved
+6b1219b6f3ba2a0e194795c2;Male;17;Class 10;10.6;4.4;6;Low;false;Improved
+6b1219b6f3ba2a0e194795c3;Male;15;Class 9;9.5;4.9;9.5;High;true;Improved
+6b1219b6f3ba2a0e194795c4;Female;21;BA;3.8;8.6;3.7;Medium;true;Declined
+6b1219b6f3ba2a0e194795c5;Female;20;BA;3.3;7.1;4.2;High;false;Declined
+6b1219b6f3ba2a0e194795c6;Male;21;BSc;7.6;7.4;8.7;Medium;false;Improved
+6b1219b6f3ba2a0e194795c7;Male;25;MA;6.9;5.8;0.1;Low;false;Improved
+6b1219b6f3ba2a0e194795c8;Male;24;MTech;11;4.7;9.2;High;false;Same
+6b1219b6f3ba2a0e194795c9;Other;26;MSc;7.5;6.2;0.6;High;false;Same
+6b1219b6f3ba2a0e194795ca;Other;15;Class 9;7.8;4.2;4.6;High;true;Improved
+6b1219b6f3ba2a0e194795cb;Male;21;BTech;4.5;6.4;6.1;Medium;true;Same
+6b1219b6f3ba2a0e194795cc;Female;18;Class 12;4.3;5.9;3.5;Medium;true;Declined
+6b1219b6f3ba2a0e194795cd;Male;16;Class 9;2.4;7;2.3;Low;false;Declined
+6b1219b6f3ba2a0e194795ce;Male;26;MA;6.1;5.5;6.5;Low;false;Improved
+6b1219b6f3ba2a0e194795cf;Male;21;BA;2.2;7.4;0.2;High;false;Improved
+6b1219b6f3ba2a0e194795d0;Male;26;MA;11.2;8.5;6.3;Low;false;Declined
+6b1219b6f3ba2a0e194795d1;Male;21;MTech;7.3;6.8;1.9;Medium;false;Same
+6b1219b6f3ba2a0e194795d2;Female;23;MA;3.2;7.6;5.6;Medium;false;Improved
+6b1219b6f3ba2a0e194795d3;Male;20;BA;7.6;6.1;8.7;Low;false;Declined
+6b1219b6f3ba2a0e194795d4;Female;25;MSc;11.2;4.4;8.2;Low;false;Declined
+6b1219b6f3ba2a0e194795d5;Female;17;Class 10;8.6;6.9;0.5;Medium;false;Declined
+6b1219b6f3ba2a0e194795d6;Female;26;MA;8.2;6.9;0.4;Medium;false;Same
+6b1219b6f3ba2a0e194795d7;Female;21;MA;11.8;4.4;3.4;Medium;true;Improved
+6b1219b6f3ba2a0e194795d8;Female;17;Class 11;9.7;4.5;3.1;Low;true;Same
+6b1219b6f3ba2a0e194795d9;Female;18;Class 12;8.2;5.6;1;Medium;false;Improved
+6b1219b6f3ba2a0e194795da;Male;24;MTech;7.4;4.6;3.9;Medium;false;Improved
+6b1219b6f3ba2a0e194795db;Male;17;Class 10;5.2;7.3;3.9;Medium;true;Same
+6b1219b6f3ba2a0e194795dc;Male;23;MTech;3.9;4.8;8.2;Low;false;Improved
+6b1219b6f3ba2a0e194795dd;Female;19;BA;10.9;8.7;2.7;Medium;true;Same
+6b1219b6f3ba2a0e194795de;Male;16;Class 9;10.2;7;9.9;Low;true;Declined
+6b1219b6f3ba2a0e194795df;Male;15;Class 8;8.4;6.8;1.3;Low;true;Improved
+6b1219b6f3ba2a0e194795e0;Female;26;MSc;6.5;8.9;2.5;Medium;true;Declined
+6b1219b6f3ba2a0e194795e1;Male;19;BSc;9.1;5.4;3.8;Medium;true;Declined
+6b1219b6f3ba2a0e194795e2;Male;23;MA;5.4;8.1;5.9;High;true;Same
+6b1219b6f3ba2a0e194795e3;Other;20;BA;5.1;5.4;3.9;High;true;Improved
+6b1219b6f3ba2a0e194795e4;Female;22;MTech;6.9;5.1;6.6;Low;false;Declined
+6b1219b6f3ba2a0e194795e5;Male;26;MSc;5.5;5.9;5.8;Medium;false;Improved
+6b1219b6f3ba2a0e194795e6;Other;20;BTech;6.2;5.6;2.3;High;false;Same
+6b1219b6f3ba2a0e194795e7;Male;23;MA;3.1;5.2;4;Medium;true;Same
+6b1219b6f3ba2a0e194795e8;Female;17;Class 11;2.5;8.9;8.8;Low;false;Declined
+6b1219b6f3ba2a0e194795e9;Male;25;MA;5;5.2;9.5;Medium;false;Improved
+6b1219b6f3ba2a0e194795ea;Female;21;MSc;3.5;4.7;6.7;Low;true;Same
+6b1219b6f3ba2a0e194795eb;Female;24;MA;10.7;4.3;5;Medium;false;Improved
+6b1219b6f3ba2a0e194795ec;Female;24;MSc;9.3;8.1;2.1;Low;true;Improved
+6b1219b6f3ba2a0e194795ed;Female;17;Class 11;9.1;4.6;6;Medium;true;Same
+6b1219b6f3ba2a0e194795ee;Male;20;BA;9.3;6.3;3.5;Medium;false;Same
+6b1219b6f3ba2a0e194795ef;Male;20;BTech;2;7.2;6.7;High;true;Improved
+6b1219b6f3ba2a0e194795f0;Female;19;BA;7.7;4;8.3;Medium;true;Declined
+6b1219b6f3ba2a0e194795f1;Female;16;Class 9;6.3;5.6;2.2;Medium;true;Same
+6b1219b6f3ba2a0e194795f2;Female;26;MTech;9.7;7.5;1.9;Medium;true;Same
+6b1219b6f3ba2a0e194795f3;Female;23;MA;10.9;5.6;3.4;Medium;true;Same
+6b1219b6f3ba2a0e194795f4;Male;17;Class 10;3;5.8;4.3;Medium;true;Declined
+6b1219b6f3ba2a0e194795f5;Female;25;MTech;7.5;6;3.8;Low;false;Improved
+6b1219b6f3ba2a0e194795f6;Female;18;Class 11;3.1;6.5;3.6;Low;true;Declined
+6b1219b6f3ba2a0e194795f7;Male;21;MA;7.8;4.7;5.4;Medium;false;Improved
+6b1219b6f3ba2a0e194795f8;Male;15;Class 8;8.8;8.9;6.5;High;false;Same
+6b1219b6f3ba2a0e194795f9;Female;19;BA;2.7;7.6;5.2;High;true;Improved
+6b1219b6f3ba2a0e194795fa;Female;16;Class 10;10.4;8.8;3.2;Medium;true;Improved
+6b1219b6f3ba2a0e194795fb;Male;20;BSc;4.1;7.1;9.4;Medium;true;Declined
+6b1219b6f3ba2a0e194795fc;Female;16;Class 10;5.2;7.6;4.4;Medium;true;Same
+6b1219b6f3ba2a0e194795fd;Female;26;MSc;11.6;4.3;1.4;High;true;Improved
+6b1219b6f3ba2a0e194795fe;Male;15;Class 9;9.5;7.5;5.1;Medium;true;Improved
+6b1219b6f3ba2a0e194795ff;Male;22;BSc;10.8;6.5;5;Medium;true;Improved
+6b1219b6f3ba2a0e19479600;Female;17;Class 10;3.1;6.5;2;Medium;true;Declined
+6b1219b6f3ba2a0e19479601;Female;19;BSc;4;7;2.5;Low;true;Same
+6b1219b6f3ba2a0e19479602;Male;25;MTech;10.5;4.4;9.1;Low;true;Declined
+6b1219b6f3ba2a0e19479603;Other;22;BSc;10.6;6.3;7.1;Medium;false;Declined
+6b1219b6f3ba2a0e19479604;Female;21;MA;3.6;5.2;8.8;Medium;false;Same
+6b1219b6f3ba2a0e19479605;Other;16;Class 10;6.8;8.8;0;Low;true;Same
+6b1219b6f3ba2a0e19479606;Female;19;BTech;2.1;5.5;3.9;Low;true;Same
+6b1219b6f3ba2a0e19479607;Male;15;Class 8;11.4;6.3;9.9;Medium;false;Declined
+6b1219b6f3ba2a0e19479608;Female;17;Class 11;11.4;7.7;1.4;High;true;Declined
+6b1219b6f3ba2a0e19479609;Other;16;Class 9;2.2;7.9;6;High;false;Same
+6b1219b6f3ba2a0e1947960a;Female;25;MA;2.3;8.3;0.5;Low;false;Declined
+6b1219b6f3ba2a0e1947960b;Female;18;Class 11;4.1;4.3;6.7;Medium;false;Declined
+6b1219b6f3ba2a0e1947960c;Male;16;Class 9;11.1;7.6;8.7;High;true;Improved
+6b1219b6f3ba2a0e1947960d;Female;16;Class 9;9.4;4.2;8.5;Medium;false;Same
+6b1219b6f3ba2a0e1947960e;Male;25;MSc;8.8;6.8;0.9;Medium;true;Improved
+6b1219b6f3ba2a0e1947960f;Female;26;MA;10.8;7.1;4;Medium;false;Same
+6b1219b6f3ba2a0e19479610;Male;20;BA;10.4;4.1;9.2;Low;true;Improved
+6b1219b6f3ba2a0e19479611;Male;23;MA;7.1;6;5;High;true;Declined
+6b1219b6f3ba2a0e19479612;Female;19;BTech;6.7;5.3;9.1;High;true;Improved
+6b1219b6f3ba2a0e19479613;Male;15;Class 9;6.1;6.1;2.7;Low;true;Improved
+6b1219b6f3ba2a0e19479614;Male;25;MSc;6.2;4.6;0;Low;false;Same
+6b1219b6f3ba2a0e19479615;Female;24;MSc;11;7.4;9.4;High;false;Same
+6b1219b6f3ba2a0e19479616;Male;21;MSc;8.8;7.7;0.7;Medium;false;Declined
+6b1219b6f3ba2a0e19479617;Male;17;Class 11;3.5;8.4;1.4;High;true;Declined
+6b1219b6f3ba2a0e19479618;Male;16;Class 10;8.1;7.9;7.6;High;false;Declined
+6b1219b6f3ba2a0e19479619;Female;17;Class 11;8.2;5.1;5.2;Medium;true;Same
+6b1219b6f3ba2a0e1947961a;Male;26;MA;11.4;6.6;9.4;Low;true;Declined
+6b1219b6f3ba2a0e1947961b;Other;17;Class 11;3.9;5.1;2.9;Low;false;Same
+6b1219b6f3ba2a0e1947961c;Female;15;Class 8;11.6;5.7;6.8;Medium;false;Same
+6b1219b6f3ba2a0e1947961d;Male;24;MSc;2.3;8.2;6.2;Low;true;Improved
+6b1219b6f3ba2a0e1947961e;Female;19;BA;5.7;6.4;9;High;true;Same
+6b1219b6f3ba2a0e1947961f;Female;20;BA;2.9;8.2;5;Medium;true;Declined
+6b1219b6f3ba2a0e19479620;Female;23;MA;6.9;7.9;3.1;Low;false;Declined
+6b1219b6f3ba2a0e19479621;Male;22;MTech;11.2;8.2;6.3;Medium;true;Declined
+6b1219b6f3ba2a0e19479622;Female;18;Class 12;8.3;7;5.7;Low;false;Declined
+6b1219b6f3ba2a0e19479623;Female;20;BTech;11.4;9;6.2;High;false;Same
+6b1219b6f3ba2a0e19479624;Male;22;MA;5.3;7.9;5.3;Medium;false;Improved
+6b1219b6f3ba2a0e19479625;Female;16;Class 9;5.8;7.2;1.5;Medium;false;Improved
+6b1219b6f3ba2a0e19479626;Female;21;MTech;8.7;4.6;0.1;High;true;Improved
+6b1219b6f3ba2a0e19479627;Male;20;BSc;11.4;8.2;0.5;Medium;true;Improved
+6b1219b6f3ba2a0e19479628;Male;17;Class 11;11.8;6;6.7;Low;false;Declined
+6b1219b6f3ba2a0e19479629;Female;16;Class 10;10.5;4.4;0.6;Low;true;Same
+6b1219b6f3ba2a0e1947962a;Male;18;Class 11;6.8;9;3.2;Medium;false;Improved
+6b1219b6f3ba2a0e1947962b;Male;16;Class 10;9;5.4;3;Low;true;Same
+6b1219b6f3ba2a0e1947962c;Female;17;Class 10;11.3;4.1;0.4;High;true;Improved
+6b1219b6f3ba2a0e1947962d;Male;17;Class 11;2.2;4.2;6.9;Medium;false;Declined
+6b1219b6f3ba2a0e1947962e;Female;17;Class 11;5.3;4.3;3.4;Low;false;Same
+6b1219b6f3ba2a0e1947962f;Other;17;Class 10;9.3;5.1;2.1;Low;false;Same
+6b1219b6f3ba2a0e19479630;Male;25;MSc;5.5;6.1;8.6;Medium;true;Same
+6b1219b6f3ba2a0e19479631;Male;23;MTech;10.9;4.6;6.6;Medium;true;Declined
+6b1219b6f3ba2a0e19479632;Male;19;BTech;11.3;4.8;9.3;High;true;Improved
+6b1219b6f3ba2a0e19479633;Male;18;Class 11;4.1;4.1;3.2;Low;false;Declined
+6b1219b6f3ba2a0e19479634;Female;15;Class 8;4.8;6.5;0.9;Medium;true;Declined
+6b1219b6f3ba2a0e19479635;Female;23;MTech;6.7;4.7;9.6;Medium;false;Same
+6b1219b6f3ba2a0e19479636;Female;23;MSc;8.7;6.6;7.5;Medium;true;Improved
+6b1219b6f3ba2a0e19479637;Female;26;MSc;6;7.7;9.1;Low;true;Improved
+6b1219b6f3ba2a0e19479638;Male;26;MA;4.8;7.9;4.8;Medium;false;Declined
+6b1219b6f3ba2a0e19479639;Female;19;BA;4.3;4.8;2.5;Medium;false;Same
+6b1219b6f3ba2a0e1947963a;Male;17;Class 11;6.8;4.6;8.1;High;false;Declined
+6b1219b6f3ba2a0e1947963b;Male;16;Class 10;10.8;7.1;0.9;Medium;false;Same
+6b1219b6f3ba2a0e1947963c;Male;17;Class 10;7;8.2;2.3;Medium;true;Declined
+6b1219b6f3ba2a0e1947963d;Male;25;MTech;9.7;4.6;5.6;High;false;Same
+6b1219b6f3ba2a0e1947963e;Male;17;Class 11;11.9;8.3;7.2;Medium;false;Improved
+6b1219b6f3ba2a0e1947963f;Male;23;MTech;4.2;5.6;4.8;Medium;false;Improved
+6b1219b6f3ba2a0e19479640;Male;17;Class 11;5.4;5;0.1;Medium;false;Declined
+6b1219b6f3ba2a0e19479641;Female;19;BA;6.3;8.9;7.4;High;true;Improved
+6b1219b6f3ba2a0e19479642;Male;15;Class 9;7.3;4.8;5.8;Low;false;Improved
+6b1219b6f3ba2a0e19479643;Female;25;MTech;4.5;4.6;6.9;Medium;false;Declined
+6b1219b6f3ba2a0e19479644;Female;21;BSc;9.9;4.6;9;Medium;true;Improved
+6b1219b6f3ba2a0e19479645;Male;19;BSc;4.8;8;4;Medium;false;Improved
+6b1219b6f3ba2a0e19479646;Female;19;BTech;7.3;4.1;7.1;High;true;Same
+6b1219b6f3ba2a0e19479647;Male;15;Class 9;8;7.2;4;Low;false;Same
+6b1219b6f3ba2a0e19479648;Female;17;Class 11;8.3;6.1;4.6;Medium;false;Same
+6b1219b6f3ba2a0e19479649;Female;16;Class 10;10.4;8;6.6;High;false;Declined
+6b1219b6f3ba2a0e1947964a;Male;17;Class 10;5.1;7.3;9.6;Medium;false;Same
+6b1219b6f3ba2a0e1947964b;Other;20;BA;9;7.1;6.4;Medium;false;Same
+6b1219b6f3ba2a0e1947964c;Male;15;Class 9;2.3;6.4;2.7;Medium;false;Same
+6b1219b6f3ba2a0e1947964d;Male;23;MA;12;7.2;2.2;Low;false;Same
+6b1219b6f3ba2a0e1947964e;Male;21;BA;10.2;8.5;1.1;Medium;true;Declined
+6b1219b6f3ba2a0e1947964f;Female;22;MTech;4.1;4.2;9.6;Low;true;Declined
+6b1219b6f3ba2a0e19479650;Female;19;BTech;7.9;7.7;4.7;High;true;Declined
+6b1219b6f3ba2a0e19479651;Female;26;MTech;4.8;4.3;0.9;Medium;true;Same
+6b1219b6f3ba2a0e19479652;Female;15;Class 8;11.1;4.2;3.2;Medium;false;Declined
+6b1219b6f3ba2a0e19479653;Female;24;MSc;8.1;4.6;2.2;High;true;Same
+6b1219b6f3ba2a0e19479654;Female;20;BA;4.2;5.5;6.5;High;true;Improved
+6b1219b6f3ba2a0e19479655;Female;18;Class 12;7.8;6.6;4.9;Low;true;Same
+6b1219b6f3ba2a0e19479656;Female;24;MTech;3.3;7.6;6.7;Medium;false;Declined
+6b1219b6f3ba2a0e19479657;Male;17;Class 11;8.4;6.2;0.1;High;true;Same
+6b1219b6f3ba2a0e19479658;Male;20;BSc;11.3;8.5;7.9;Medium;true;Same
+6b1219b6f3ba2a0e19479659;Female;24;MTech;11;6.1;9.4;Medium;false;Same
+6b1219b6f3ba2a0e1947965a;Female;15;Class 9;5.9;4.9;2.9;Medium;true;Same
+6b1219b6f3ba2a0e1947965b;Male;19;BTech;2.8;8.7;0.8;Medium;false;Declined
+6b1219b6f3ba2a0e1947965c;Male;22;MA;5.5;4.4;7.5;Medium;false;Declined
+6b1219b6f3ba2a0e1947965d;Male;22;MSc;3;8.9;8;Medium;true;Declined
+6b1219b6f3ba2a0e1947965e;Female;26;MTech;7.5;5.9;2.5;Medium;false;Declined
+6b1219b6f3ba2a0e1947965f;Female;16;Class 9;5.1;8.6;6;Medium;true;Declined
+6b1219b6f3ba2a0e19479660;Female;18;Class 12;5.6;4.8;6.1;Medium;true;Improved
+6b1219b6f3ba2a0e19479661;Female;20;BA;9.5;7.4;9.4;Low;false;Same
+6b1219b6f3ba2a0e19479662;Female;16;Class 9;2.1;6.7;2.9;Low;true;Declined
+6b1219b6f3ba2a0e19479663;Other;21;BSc;6.6;8.8;2.3;Medium;false;Same
+6b1219b6f3ba2a0e19479664;Male;15;Class 8;11;8.9;7.6;High;true;Same
+6b1219b6f3ba2a0e19479665;Male;21;BA;4.4;6.5;9.9;High;false;Improved
+6b1219b6f3ba2a0e19479666;Female;16;Class 9;11.6;9;3.1;Low;false;Improved
+6b1219b6f3ba2a0e19479667;Female;21;MA;8.9;6.5;8.4;Low;true;Declined
+6b1219b6f3ba2a0e19479668;Female;25;MA;7.7;4.6;1.8;High;false;Improved
+6b1219b6f3ba2a0e19479669;Female;23;MA;3.1;4.3;5.1;Low;false;Same
+6b1219b6f3ba2a0e1947966a;Female;16;Class 9;7.2;6.1;2;Medium;false;Same
+6b1219b6f3ba2a0e1947966b;Female;21;MTech;11.6;5.3;9.7;Medium;false;Same
+6b1219b6f3ba2a0e1947966c;Male;24;MTech;2.4;6.4;0.4;Low;false;Improved
+6b1219b6f3ba2a0e1947966d;Male;22;BTech;2.4;6.4;1.3;Low;false;Improved
+6b1219b6f3ba2a0e1947966e;Female;16;Class 10;11.6;8.6;8.8;Low;true;Same
+6b1219b6f3ba2a0e1947966f;Male;25;MSc;6.3;7.2;4.3;Medium;false;Same
+6b1219b6f3ba2a0e19479670;Male;16;Class 9;6.4;9;6.9;Medium;true;Same
+6b1219b6f3ba2a0e19479671;Male;24;MTech;7.6;8.3;0.1;High;false;Same
+6b1219b6f3ba2a0e19479672;Female;21;MTech;6.4;4.6;3.6;Medium;false;Declined
+6b1219b6f3ba2a0e19479673;Male;24;MTech;9.9;7.5;1.5;Medium;false;Improved
+6b1219b6f3ba2a0e19479674;Female;25;MSc;6.3;8.2;0.2;High;true;Declined
+6b1219b6f3ba2a0e19479675;Female;15;Class 8;3.5;4.9;0.3;High;false;Declined
+6b1219b6f3ba2a0e19479676;Female;23;MTech;2.5;5.4;8.5;Medium;false;Same
+6b1219b6f3ba2a0e19479677;Female;23;MSc;4.1;8.1;1.9;Medium;false;Same
+6b1219b6f3ba2a0e19479678;Male;17;Class 10;10.6;7.9;3.7;High;true;Same
+6b1219b6f3ba2a0e19479679;Female;23;MSc;11.3;8.9;0.4;Low;true;Improved
+6b1219b6f3ba2a0e1947967a;Female;15;Class 8;6.8;8.1;8.4;Low;true;Declined
+6b1219b6f3ba2a0e1947967b;Male;20;BA;2;8.8;3.2;Medium;false;Same
+6b1219b6f3ba2a0e1947967c;Male;26;MSc;8.7;7;5.3;Low;false;Improved
+6b1219b6f3ba2a0e1947967d;Male;18;Class 11;3.1;4.7;2.1;Medium;true;Declined
+6b1219b6f3ba2a0e1947967e;Female;19;BTech;3.6;6.7;3.3;Medium;true;Declined
+6b1219b6f3ba2a0e1947967f;Female;26;MA;6;6.9;4.1;Low;true;Same
+6b1219b6f3ba2a0e19479680;Male;25;MA;4.3;7.5;7.9;Low;true;Improved
+6b1219b6f3ba2a0e19479681;Male;21;BSc;7.7;8;5.8;Low;true;Improved
+6b1219b6f3ba2a0e19479682;Male;20;BSc;7.2;4.8;0.7;Medium;false;Improved
+6b1219b6f3ba2a0e19479683;Female;15;Class 8;10;6.2;9.1;High;false;Declined
+6b1219b6f3ba2a0e19479684;Female;18;Class 11;2.5;8.7;9;Medium;true;Improved
+6b1219b6f3ba2a0e19479685;Female;22;MTech;9.1;8.6;7.4;Medium;true;Declined
+6b1219b6f3ba2a0e19479686;Male;22;MA;2.7;4.6;9;Medium;true;Improved
+6b1219b6f3ba2a0e19479687;Male;15;Class 8;7.9;5.8;6.1;High;false;Declined
+6b1219b6f3ba2a0e19479688;Male;25;MSc;3.6;8;1.6;Medium;true;Same
+6b1219b6f3ba2a0e19479689;Male;25;MA;11.1;4.2;3;Medium;true;Same
+6b1219b6f3ba2a0e1947968a;Female;19;BTech;8.9;7.3;8.2;Medium;true;Same
+6b1219b6f3ba2a0e1947968b;Female;15;Class 8;6.6;6.9;2.2;Low;true;Same
+6b1219b6f3ba2a0e1947968c;Male;26;MSc;4.5;5.3;9.7;High;true;Improved
+6b1219b6f3ba2a0e1947968d;Male;24;MSc;9;7.2;0.6;Medium;false;Same
+6b1219b6f3ba2a0e1947968e;Female;16;Class 10;3.2;7.4;2.7;Medium;true;Same
+6b1219b6f3ba2a0e1947968f;Female;19;BSc;2.1;7.4;2.6;Medium;true;Declined
+6b1219b6f3ba2a0e19479690;Male;26;MSc;8.9;7.7;8.9;Low;false;Same
+6b1219b6f3ba2a0e19479691;Female;20;BTech;4.3;6.9;6.5;Low;false;Improved
+6b1219b6f3ba2a0e19479692;Other;20;BSc;2.5;6.6;3.7;High;false;Same
+6b1219b6f3ba2a0e19479693;Male;19;BA;10.1;5;2.4;Medium;true;Improved
+6b1219b6f3ba2a0e19479694;Female;26;MTech;4.9;7.7;8.9;Medium;true;Improved
+6b1219b6f3ba2a0e19479695;Female;24;MTech;8.1;4.5;8.8;Medium;true;Improved
+6b1219b6f3ba2a0e19479696;Female;21;BTech;7.5;6.6;3.3;Medium;true;Improved
+6b1219b6f3ba2a0e19479697;Male;23;MSc;4.7;7.3;5.3;High;false;Same
+6b1219b6f3ba2a0e19479698;Male;19;BTech;4.3;7.5;9.8;High;true;Same
+6b1219b6f3ba2a0e19479699;Female;24;MSc;3.7;4.8;4.9;Low;false;Improved
+6b1219b6f3ba2a0e1947969a;Female;21;MA;6.7;8;9.4;High;true;Same
+6b1219b6f3ba2a0e1947969b;Female;19;BTech;2.2;4.8;9.7;Medium;true;Improved
+6b1219b6f3ba2a0e1947969c;Other;15;Class 9;11.3;7.4;6.1;High;false;Declined
+6b1219b6f3ba2a0e1947969d;Male;16;Class 9;8.9;8.2;5.3;Low;true;Declined
+6b1219b6f3ba2a0e1947969e;Male;17;Class 10;5.5;8;6.7;Low;true;Declined
+6b1219b6f3ba2a0e1947969f;Male;21;MSc;2.2;5.5;2.4;Medium;false;Same
+6b1219b6f3ba2a0e194796a0;Male;17;Class 10;4.6;6.6;7.8;Low;false;Same
+6b1219b6f3ba2a0e194796a1;Female;21;MTech;3.2;7.6;3.5;Medium;true;Same
+6b1219b6f3ba2a0e194796a2;Male;24;MTech;3.8;4.9;8.3;Low;true;Same
+6b1219b6f3ba2a0e194796a3;Female;25;MSc;12;5.7;4;Low;false;Declined
+6b1219b6f3ba2a0e194796a4;Male;23;MSc;4.1;7.6;0.8;Low;false;Declined
+6b1219b6f3ba2a0e194796a5;Male;24;MSc;3.9;8.2;2.7;High;true;Improved
+6b1219b6f3ba2a0e194796a6;Male;20;BTech;10.3;4.1;6.7;Low;true;Same
+6b1219b6f3ba2a0e194796a7;Male;26;MA;9.1;5.3;3.8;Medium;false;Improved
+6b1219b6f3ba2a0e194796a8;Other;25;MA;7;7.2;6;Medium;false;Improved
+6b1219b6f3ba2a0e194796a9;Female;22;MSc;3.8;6.6;2.7;Medium;false;Improved
+6b1219b6f3ba2a0e194796aa;Female;23;MA;9.1;8.5;1.2;Low;true;Same
+6b1219b6f3ba2a0e194796ab;Other;17;Class 10;11.7;6.5;1;Medium;true;Same
+6b1219b6f3ba2a0e194796ac;Male;19;BA;3;7.1;3.5;High;false;Improved
+6b1219b6f3ba2a0e194796ad;Female;21;BSc;9.7;5;8.2;Low;false;Improved
+6b1219b6f3ba2a0e194796ae;Male;23;MTech;11.7;4.2;4;Low;true;Same
+6b1219b6f3ba2a0e194796af;Female;15;Class 9;8.2;6;9.4;Medium;true;Same
+6b1219b6f3ba2a0e194796b0;Female;20;BA;10.2;7.4;0.2;Medium;true;Declined
+6b1219b6f3ba2a0e194796b1;Male;18;Class 12;11.4;6.9;9.7;High;true;Same
+6b1219b6f3ba2a0e194796b2;Female;20;BA;5;4.3;7.7;Low;true;Declined
+6b1219b6f3ba2a0e194796b3;Male;17;Class 11;4.4;8.2;1.8;Low;true;Same
+6b1219b6f3ba2a0e194796b4;Male;21;BTech;10.8;4.8;2.1;Medium;true;Improved
+6b1219b6f3ba2a0e194796b5;Male;16;Class 9;2.9;8;2.8;Medium;false;Declined
+6b1219b6f3ba2a0e194796b6;Male;20;BTech;5.5;8.5;4.2;Low;false;Improved
+6b1219b6f3ba2a0e194796b7;Other;25;MSc;4.5;6.6;10;Low;true;Declined
+6b1219b6f3ba2a0e194796b8;Female;20;BA;5.9;7.4;8.5;High;false;Declined
+6b1219b6f3ba2a0e194796b9;Male;22;MTech;10.8;4.1;8.5;Low;true;Improved
+6b1219b6f3ba2a0e194796ba;Female;22;BSc;10.9;5.4;0.5;High;true;Same
+6b1219b6f3ba2a0e194796bb;Male;25;MA;4.5;8.9;1.9;Low;false;Same
+6b1219b6f3ba2a0e194796bc;Male;16;Class 10;4.1;4.1;1;High;false;Declined
+6b1219b6f3ba2a0e194796bd;Female;24;MSc;5.6;7.4;4.6;Low;true;Improved
+6b1219b6f3ba2a0e194796be;Female;24;MSc;8.7;7.6;4.8;Medium;true;Declined
+6b1219b6f3ba2a0e194796bf;Female;15;Class 9;4.9;8.7;9.9;Low;true;Declined
+6b1219b6f3ba2a0e194796c0;Female;22;MSc;10.1;7;5.9;Medium;true;Declined
+6b1219b6f3ba2a0e194796c1;Male;25;MTech;10.5;7.1;2.5;Medium;false;Declined
+6b1219b6f3ba2a0e194796c2;Female;15;Class 8;10.5;8.2;5.1;Low;false;Same
+6b1219b6f3ba2a0e194796c3;Male;26;MA;9.5;5.4;2.7;High;true;Same
+6b1219b6f3ba2a0e194796c4;Male;20;BTech;3.5;6;5.6;High;true;Declined
+6b1219b6f3ba2a0e194796c5;Female;26;MA;4;7.7;6;High;false;Declined
+6b1219b6f3ba2a0e194796c6;Female;22;MSc;6.4;7;6.7;High;false;Same
+6b1219b6f3ba2a0e194796c7;Male;18;Class 11;7.4;7.4;4.3;High;true;Declined
+6b1219b6f3ba2a0e194796c8;Male;24;MA;3.2;6.1;3.9;High;false;Improved
+6b1219b6f3ba2a0e194796c9;Male;21;MTech;9.9;8.9;4.9;Low;true;Improved
+6b1219b6f3ba2a0e194796ca;Female;25;MA;2.3;6.8;4.5;Medium;true;Declined
+6b1219b6f3ba2a0e194796cb;Male;23;MA;6.4;6.5;4.7;Low;false;Same
+6b1219b6f3ba2a0e194796cc;Female;17;Class 11;8.1;4.1;0.2;Medium;false;Improved
+6b1219b6f3ba2a0e194796cd;Female;17;Class 11;9.8;9;4.2;High;false;Improved
+6b1219b6f3ba2a0e194796ce;Female;25;MSc;9.6;7.2;1.1;Medium;true;Improved
+6b1219b6f3ba2a0e194796cf;Male;24;MTech;8.8;8;8;Medium;false;Declined
+6b1219b6f3ba2a0e194796d0;Male;17;Class 11;10.1;8.2;6.4;Medium;true;Same
+6b1219b6f3ba2a0e194796d1;Female;21;BA;4.8;7;5.8;Medium;true;Improved
+6b1219b6f3ba2a0e194796d2;Male;18;Class 11;7.7;4.9;4.4;Medium;true;Declined
+6b1219b6f3ba2a0e194796d3;Male;25;MA;3.3;6.5;2.1;Low;true;Improved
+6b1219b6f3ba2a0e194796d4;Male;23;MTech;2.1;5.8;8.5;Medium;true;Same
+6b1219b6f3ba2a0e194796d5;Female;16;Class 9;5.4;5.4;4.1;Medium;false;Improved
+6b1219b6f3ba2a0e194796d6;Female;25;MTech;7.3;6.8;5.4;High;false;Declined
+6b1219b6f3ba2a0e194796d7;Male;23;MTech;11;7.3;5.7;Low;true;Declined
+6b1219b6f3ba2a0e194796d8;Female;19;BA;5;6.5;7.4;Medium;true;Same
+6b1219b6f3ba2a0e194796d9;Male;23;MSc;3.8;6.8;2;Medium;true;Improved
+6b1219b6f3ba2a0e194796da;Male;16;Class 10;2.2;4.5;2.7;High;false;Same
+6b1219b6f3ba2a0e194796db;Other;23;MA;5.6;6.3;3.6;Medium;false;Declined
+6b1219b6f3ba2a0e194796dc;Male;23;MA;7.3;6.7;3.6;Medium;true;Declined
+6b1219b6f3ba2a0e194796dd;Male;21;BA;10.6;5.3;8.1;Medium;true;Same
+6b1219b6f3ba2a0e194796de;Male;21;BSc;6;7.5;5.4;Low;false;Improved
+6b1219b6f3ba2a0e194796df;Female;23;MTech;6;6.2;2.9;Low;true;Same
+6b1219b6f3ba2a0e194796e0;Male;19;BA;4.9;8;9.9;High;true;Declined
+6b1219b6f3ba2a0e194796e1;Female;25;MTech;6.3;4.5;2;Medium;true;Improved
+6b1219b6f3ba2a0e194796e2;Female;21;MA;3.7;6.5;2.5;High;false;Same
+6b1219b6f3ba2a0e194796e3;Other;23;MSc;5.7;8.8;2.1;Medium;true;Improved
+6b1219b6f3ba2a0e194796e4;Male;20;BA;4;4.1;7.4;Low;false;Same
+6b1219b6f3ba2a0e194796e5;Female;21;BTech;6.9;5.5;4.4;Medium;false;Improved
+6b1219b6f3ba2a0e194796e6;Male;26;MSc;3.6;8;5.8;High;false;Improved
+6b1219b6f3ba2a0e194796e7;Female;22;MTech;8.4;5.2;1.8;High;true;Declined
+6b1219b6f3ba2a0e194796e8;Female;24;MA;8.4;4.9;6.1;Medium;false;Improved
+6b1219b6f3ba2a0e194796e9;Male;25;MSc;5.2;6.7;0.3;Medium;true;Declined
+6b1219b6f3ba2a0e194796ea;Female;26;MTech;6.3;8.7;5.9;High;true;Declined
+6b1219b6f3ba2a0e194796eb;Female;16;Class 9;3.5;6.5;1;Medium;false;Same
+6b1219b6f3ba2a0e194796ec;Female;21;MSc;9.5;4.2;6.4;Medium;true;Declined
+6b1219b6f3ba2a0e194796ed;Female;19;BA;10;7.1;5.6;Medium;true;Improved
+6b1219b6f3ba2a0e194796ee;Female;19;BSc;7.5;4.2;5.7;Low;true;Declined
+6b1219b6f3ba2a0e194796ef;Female;15;Class 9;6.3;8.3;5.8;Medium;true;Same
+6b1219b6f3ba2a0e194796f0;Female;15;Class 8;8.6;5.7;7.4;Medium;false;Same
+6b1219b6f3ba2a0e194796f1;Male;21;MA;12;4.1;2.6;Low;false;Same
+6b1219b6f3ba2a0e194796f2;Female;19;BSc;9.6;6.1;4.8;Medium;true;Same
+6b1219b6f3ba2a0e194796f3;Female;18;Class 11;6;6;8.6;Low;false;Same
+6b1219b6f3ba2a0e194796f4;Female;24;MSc;11.9;4.7;2;Medium;false;Declined
+6b1219b6f3ba2a0e194796f5;Male;16;Class 9;5.3;8.8;0.2;Low;true;Same
+6b1219b6f3ba2a0e194796f6;Male;17;Class 11;8.4;7.3;2.6;Medium;true;Same
+6b1219b6f3ba2a0e194796f7;Male;17;Class 10;4.7;5.8;1.1;Low;true;Declined
+6b1219b6f3ba2a0e194796f8;Female;25;MTech;6;6.2;4.4;High;false;Same
+6b1219b6f3ba2a0e194796f9;Male;16;Class 9;9.4;8.3;5.2;Medium;true;Declined
+6b1219b6f3ba2a0e194796fa;Female;19;BA;8.9;4.8;7.5;Low;false;Improved
+6b1219b6f3ba2a0e194796fb;Female;22;MSc;11.5;4.2;5.6;Medium;true;Same
+6b1219b6f3ba2a0e194796fc;Female;23;MA;3.1;6.7;8.8;Medium;true;Declined
+6b1219b6f3ba2a0e194796fd;Male;25;MTech;3.3;6.4;4.2;Medium;false;Improved
+6b1219b6f3ba2a0e194796fe;Male;20;BTech;5.9;4.3;8.8;Medium;false;Same
+6b1219b6f3ba2a0e194796ff;Other;18;Class 11;6.8;6;5.1;Medium;false;Improved
+6b1219b6f3ba2a0e19479700;Male;15;Class 8;10.2;4.3;4.7;Medium;false;Same
+6b1219b6f3ba2a0e19479701;Female;18;Class 11;5.8;5.4;3.7;High;true;Declined
+6b1219b6f3ba2a0e19479702;Male;17;Class 11;8.3;5;9.1;Medium;false;Improved
+6b1219b6f3ba2a0e19479703;Female;17;Class 11;9.7;8.1;7.4;High;false;Same
+6b1219b6f3ba2a0e19479704;Male;16;Class 9;6.9;4.8;6.4;High;false;Declined
+6b1219b6f3ba2a0e19479705;Female;19;Class 12;6.3;4.2;1.5;Low;false;Same
+6b1219b6f3ba2a0e19479706;Male;21;BTech;2.4;4.1;5.2;Medium;true;Declined
+6b1219b6f3ba2a0e19479707;Other;18;Class 12;4.7;4.7;8.6;High;false;Declined
+6b1219b6f3ba2a0e19479708;Other;19;BTech;5.6;7.7;0.4;High;true;Improved
+6b1219b6f3ba2a0e19479709;Male;25;MSc;6.2;4.4;9.6;Low;true;Declined
+6b1219b6f3ba2a0e1947970a;Female;26;MTech;11.8;5.8;9;Medium;false;Same
+6b1219b6f3ba2a0e1947970b;Male;23;MSc;4.7;5.8;1.1;Medium;true;Improved
+6b1219b6f3ba2a0e1947970c;Male;17;Class 11;10.2;8.7;0.4;Medium;true;Declined
+6b1219b6f3ba2a0e1947970d;Male;23;MSc;7;5.4;9;Medium;true;Same
+6b1219b6f3ba2a0e1947970e;Male;17;Class 11;4.3;4.5;7.4;Medium;false;Same
+6b1219b6f3ba2a0e1947970f;Male;23;MSc;7.4;7.9;0.7;Medium;false;Same
+6b1219b6f3ba2a0e19479710;Male;17;Class 11;7.4;5.6;4.2;High;false;Declined
+6b1219b6f3ba2a0e19479711;Female;24;MSc;11.2;6;2;Medium;true;Improved
+6b1219b6f3ba2a0e19479712;Female;20;BTech;2.4;6;9;Medium;false;Same
+6b1219b6f3ba2a0e19479713;Male;16;Class 9;6.4;6.5;8.4;Low;true;Same
+6b1219b6f3ba2a0e19479714;Male;18;Class 11;4.3;6.2;4.7;Medium;true;Same
+6b1219b6f3ba2a0e19479715;Female;19;Class 12;6.3;8.8;7.4;High;true;Same
+6b1219b6f3ba2a0e19479716;Female;17;Class 11;2.6;7.1;6.4;Low;false;Same
+6b1219b6f3ba2a0e19479717;Male;15;Class 9;4.8;8.7;3;Low;true;Same
+6b1219b6f3ba2a0e19479718;Female;23;MA;7.3;8.6;7.3;Low;true;Same
+6b1219b6f3ba2a0e19479719;Female;17;Class 11;8.1;7.4;9.2;Low;false;Same
+6b1219b6f3ba2a0e1947971a;Female;19;BTech;6.8;7.8;0.9;Medium;true;Declined
+6b1219b6f3ba2a0e1947971b;Male;17;Class 10;10;8.4;5.8;Low;true;Same
+6b1219b6f3ba2a0e1947971c;Male;26;MTech;7.1;8;1.6;Low;false;Improved
+6b1219b6f3ba2a0e1947971d;Male;15;Class 8;3.7;7.8;9.3;Low;false;Same
+6b1219b6f3ba2a0e1947971e;Female;22;MSc;2.7;4.3;0.8;Medium;true;Declined
+6b1219b6f3ba2a0e1947971f;Female;16;Class 10;10.1;7.2;4.2;High;true;Same
+6b1219b6f3ba2a0e19479720;Male;25;MSc;7.9;4.2;5.4;Low;false;Same
+6b1219b6f3ba2a0e19479721;Female;24;MA;7.9;8.5;9;Low;false;Improved
+6b1219b6f3ba2a0e19479722;Male;17;Class 11;10.7;5.2;4.8;Medium;true;Same
+6b1219b6f3ba2a0e19479723;Male;15;Class 9;2.8;4;9.4;Medium;true;Improved
+6b1219b6f3ba2a0e19479724;Female;20;BSc;4.2;4.7;9.3;High;false;Same
+6b1219b6f3ba2a0e19479725;Male;18;Class 11;8;8.5;6.4;Medium;false;Declined
+6b1219b6f3ba2a0e19479726;Female;21;MA;3.3;7.1;3;High;false;Improved
+6b1219b6f3ba2a0e19479727;Female;15;Class 8;9.1;4.7;4.4;Medium;false;Improved
+6b1219b6f3ba2a0e19479728;Female;22;BTech;3.4;7.3;3.1;Medium;false;Same
+6b1219b6f3ba2a0e19479729;Male;20;BTech;2.8;7.3;5.8;Medium;false;Same
+6b1219b6f3ba2a0e1947972a;Female;21;BTech;5.1;4.3;5.5;Low;true;Same
+6b1219b6f3ba2a0e1947972b;Female;22;MSc;2.8;4.5;8;High;true;Same
+6b1219b6f3ba2a0e1947972c;Male;23;MSc;9.9;6.3;7.7;Low;true;Same
+6b1219b6f3ba2a0e1947972d;Female;20;BA;11.2;8.5;9.5;Medium;false;Same
+6b1219b6f3ba2a0e1947972e;Male;16;Class 10;2.5;4.6;1.2;Low;false;Same
+6b1219b6f3ba2a0e1947972f;Female;16;Class 9;5.9;4.8;0.8;Low;false;Declined
+6b1219b6f3ba2a0e19479730;Male;23;MTech;5.7;5.9;10;Medium;false;Same
+6b1219b6f3ba2a0e19479731;Other;17;Class 11;5.2;8.1;9.7;Low;false;Improved
+6b1219b6f3ba2a0e19479732;Male;21;BTech;6.1;6.2;4;Low;true;Declined
+6b1219b6f3ba2a0e19479733;Male;16;Class 10;7;5.3;0.7;Medium;true;Improved
+6b1219b6f3ba2a0e19479734;Female;20;BSc;4.4;9;5.6;High;false;Declined
+6b1219b6f3ba2a0e19479735;Female;17;Class 11;10.7;6.1;3.9;High;true;Declined
+6b1219b6f3ba2a0e19479736;Other;26;MSc;4.5;5.1;7.4;Low;false;Declined
+6b1219b6f3ba2a0e19479737;Female;18;Class 12;4.8;5.9;0.7;Low;false;Same
+6b1219b6f3ba2a0e19479738;Female;22;MTech;6.7;6.3;9.8;Low;false;Same
+6b1219b6f3ba2a0e19479739;Male;19;BA;9.9;4.2;5.4;Medium;true;Same
+6b1219b6f3ba2a0e1947973a;Male;16;Class 9;11.6;4.3;8.9;Medium;false;Same
+6b1219b6f3ba2a0e1947973b;Male;22;MSc;8.5;6.4;9.5;Low;true;Improved
+6b1219b6f3ba2a0e1947973c;Male;20;BTech;3;8.7;9.9;Medium;false;Declined
+6b1219b6f3ba2a0e1947973d;Female;20;BSc;10.8;6.4;2.2;High;false;Declined
+6b1219b6f3ba2a0e1947973e;Female;19;BTech;6.9;8;4.4;Low;true;Improved
+6b1219b6f3ba2a0e1947973f;Female;22;BTech;7.9;8.1;3.2;Medium;false;Declined
+6b1219b6f3ba2a0e19479740;Male;25;MA;3.7;5.6;4.8;Low;false;Same
+6b1219b6f3ba2a0e19479741;Female;19;BTech;2;4.4;2.4;Low;false;Same
+6b1219b6f3ba2a0e19479742;Male;26;MTech;3.1;8.6;4.3;High;true;Same
+6b1219b6f3ba2a0e19479743;Male;25;MA;9.8;4.3;5.6;High;false;Improved
+6b1219b6f3ba2a0e19479744;Male;21;BSc;11;5.9;6.6;Low;true;Improved
+6b1219b6f3ba2a0e19479745;Female;19;Class 12;11.2;6.7;7.8;High;true;Same
+6b1219b6f3ba2a0e19479746;Male;23;MSc;11.9;4.1;8.1;Medium;true;Same
+6b1219b6f3ba2a0e19479747;Female;22;MSc;6.5;5;0;Medium;false;Same
+6b1219b6f3ba2a0e19479748;Male;17;Class 10;5;6.6;2.9;High;true;Same
+6b1219b6f3ba2a0e19479749;Female;26;MA;11.3;6.8;9.1;Medium;false;Same
+6b1219b6f3ba2a0e1947974a;Male;20;BTech;5.5;6.7;6.8;Low;true;Same
+6b1219b6f3ba2a0e1947974b;Female;15;Class 9;7.1;4.1;1.9;Low;true;Declined
+6b1219b6f3ba2a0e1947974c;Female;20;BA;4.4;7.5;4.5;Medium;false;Improved
+6b1219b6f3ba2a0e1947974d;Male;23;MA;10.8;7.7;3.6;Low;false;Improved

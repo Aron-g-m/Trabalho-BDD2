@@ -1,0 +1,84 @@
+[{
+  "_id": 15,
+  "count": 94,
+  "avgSleepHrs": 6.536170212765957,
+  "avgScreenHrs": 7.089361702127659,
+  "avgActivityHrs": 5.059574468085106
+},
+{
+  "_id": 16,
+  "count": 88,
+  "avgSleepHrs": 6.520454545454545,
+  "avgScreenHrs": 6.8306818181818185,
+  "avgActivityHrs": 5.0249999999999995
+},
+{
+  "_id": 17,
+  "count": 92,
+  "avgSleepHrs": 6.477173913043478,
+  "avgScreenHrs": 7.2043478260869565,
+  "avgActivityHrs": 4.804347826086956
+},
+{
+  "_id": 18,
+  "count": 71,
+  "avgSleepHrs": 6.338028169014085,
+  "avgScreenHrs": 6.354929577464788,
+  "avgActivityHrs": 5.178873239436619
+},
+{
+  "_id": 19,
+  "count": 82,
+  "avgSleepHrs": 6.36829268292683,
+  "avgScreenHrs": 6.568292682926829,
+  "avgActivityHrs": 5.2439024390243905
+},
+{
+  "_id": 20,
+  "count": 87,
+  "avgSleepHrs": 6.544827586206896,
+  "avgScreenHrs": 6.477011494252873,
+  "avgActivityHrs": 5.875862068965517
+},
+{
+  "_id": 21,
+  "count": 89,
+  "avgSleepHrs": 6.371910112359551,
+  "avgScreenHrs": 7.502247191011237,
+  "avgActivityHrs": 4.896629213483147
+},
+{
+  "_id": 22,
+  "count": 77,
+  "avgSleepHrs": 6.3194805194805195,
+  "avgScreenHrs": 6.723376623376624,
+  "avgActivityHrs": 4.938961038961039
+},
+{
+  "_id": 23,
+  "count": 91,
+  "avgSleepHrs": 6.587912087912088,
+  "avgScreenHrs": 7.135164835164835,
+  "avgActivityHrs": 5.05054945054945
+},
+{
+  "_id": 24,
+  "count": 75,
+  "avgSleepHrs": 6.468,
+  "avgScreenHrs": 7.050666666666666,
+  "avgActivityHrs": 4.398666666666666
+},
+{
+  "_id": 25,
+  "count": 76,
+  "avgSleepHrs": 6.190789473684211,
+  "avgScreenHrs": 6.8394736842105255,
+  "avgActivityHrs": 4.4828947368421055
+},
+{
+  "_id": 26,
+  "count": 78,
+  "avgSleepHrs": 6.619230769230769,
+  "avgScreenHrs": 6.952564102564102,
+  "avgActivityHrs": 5.161538461538462
+}]

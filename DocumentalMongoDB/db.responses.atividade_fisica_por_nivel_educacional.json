@@ -1,0 +1,77 @@
+[{
+  "_id": "BTech",
+  "count": 84,
+  "avgWeeklyActivity": 5.521428571428571,
+  "minActivity": 0.2,
+  "maxActivity": 9.9
+},
+{
+  "_id": "BA",
+  "count": 62,
+  "avgWeeklyActivity": 5.312903225806451,
+  "minActivity": 0.2,
+  "maxActivity": 9.9
+},
+{
+  "_id": "BSc",
+  "count": 85,
+  "avgWeeklyActivity": 5.221176470588236,
+  "minActivity": 0.3,
+  "maxActivity": 9.9
+},
+{
+  "_id": "Class 11",
+  "count": 88,
+  "avgWeeklyActivity": 5.140909090909091,
+  "minActivity": 0,
+  "maxActivity": 10
+},
+{
+  "_id": "Class 9",
+  "count": 87,
+  "avgWeeklyActivity": 5.093103448275862,
+  "minActivity": 0,
+  "maxActivity": 9.9
+},
+{
+  "_id": "Class 10",
+  "count": 87,
+  "avgWeeklyActivity": 5.0137931034482754,
+  "minActivity": 0,
+  "maxActivity": 9.9
+},
+{
+  "_id": "Class 8",
+  "count": 50,
+  "avgWeeklyActivity": 4.978,
+  "minActivity": 0.3,
+  "maxActivity": 9.9
+},
+{
+  "_id": "Class 12",
+  "count": 47,
+  "avgWeeklyActivity": 4.872340425531915,
+  "minActivity": 0.6,
+  "maxActivity": 9.9
+},
+{
+  "_id": "MTech",
+  "count": 143,
+  "avgWeeklyActivity": 4.815384615384615,
+  "minActivity": 0.1,
+  "maxActivity": 10
+},
+{
+  "_id": "MSc",
+  "count": 138,
+  "avgWeeklyActivity": 4.807246376811594,
+  "minActivity": 0,
+  "maxActivity": 10
+},
+{
+  "_id": "MA",
+  "count": 129,
+  "avgWeeklyActivity": 4.7984496124031,
+  "minActivity": 0,
+  "maxActivity": 9.9
+}]
