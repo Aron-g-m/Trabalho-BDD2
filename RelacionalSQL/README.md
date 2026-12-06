@@ -4,6 +4,17 @@ Transformação do conjunto *Gaming and Mental Health* no MySQL com
 [SQLMesh](https://sqlmesh.readthedocs.io). O resultado é gravado no próprio
 banco de origem (`gaming_mental`), ao lado da tabela original, que nunca é alterada.
 
+## Dados
+
+O pipeline foi executado sobre o conjunto completo (25.150 linhas), carregado no
+MySQL em `gaming_mental.respondentes_saude_mental`. O arquivo completo não é
+versionado. Para testar o pipeline há um recorte de 1.000 linhas em
+`data/sample/gaming_amostra_1000.csv`.
+
+- **Fonte do conjunto original:** _preencher (nome, link e licença)_
+- **Como carregar:** importe o CSV no MySQL Workbench (Table Data Import Wizard)
+  para `gaming_mental.respondentes_saude_mental` e rode `sql/01_preparar_origem.sql`.
+
 ## Requisitos
 
 - MySQL 8.0 ou superior (usa funções de janela)

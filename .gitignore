@@ -12,3 +12,6 @@ logs/
 # sistema
 .DS_Store
 Thumbs.db
+
+RelacionalSQL/data/raw/*
+!RelacionalSQL/data/raw/.gitkeep

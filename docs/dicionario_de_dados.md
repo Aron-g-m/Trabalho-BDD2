@@ -1,7 +1,8 @@
 # Dicionário de dados e regras de transformação
 
 Chave: `id_player` (inteiro sequencial criado sobre a tabela importada).
-Conjunto de origem: 1.000 linhas e 39 colunas (38 numéricas e `gender`).
+Conjunto usado: 25.150 linhas e 39 colunas (38 numéricas e `gender`).
+Amostra versionada: 1.000 linhas, em `RelacionalSQL/data/sample/`.
 
 ## Colunas originais (agrupadas só para facilitar a leitura)
 
@@ -11,8 +12,6 @@ Conjunto de origem: 1.000 linhas e 39 colunas (38 numéricas e `gender`).
 | Hábitos de jogo | `daily_gaming_hours`, `weekly_sessions`, `years_gaming`, `weekend_gaming_hours`, `multiplayer_ratio`, `violent_games_ratio`, `mobile_gaming_ratio`, `night_gaming_ratio`, `friends_gaming_count`, `online_friends`, `esports_interest`, `headset_usage`, `competitive_rank`, `internet_quality`, `streaming_hours`, `microtransactions_spending`, `toxic_exposure` |
 | Saúde e bem-estar | `sleep_hours`, `caffeine_intake`, `exercise_hours`, `stress_level`, `anxiety_score`, `depression_score`, `loneliness_score`, `aggression_score`, `happiness_score`, `addiction_level`, `bmi`, `screen_time_total`, `eye_strain_score`, `back_pain_score` |
 | Vida social e desempenho | `social_interaction_score`, `relationship_satisfaction`, `academic_performance`, `work_productivity`, `parental_supervision` |
-
-> Complete aqui as unidades e escalas de cada coluna, se a fonte as documentar.
 
 ## Regras aplicadas
 
