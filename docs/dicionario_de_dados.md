@@ -4,6 +4,8 @@ Chave: `id_player` (inteiro sequencial criado sobre a tabela importada).
 Conjunto usado: 25.150 linhas e 39 colunas (38 numéricas e `gender`).
 Amostra versionada: 1.000 linhas, em `RelacionalSQL/data/sample/`.
 
+> Este dicionário descreve apenas o conjunto do banco relacional (MySQL). O conjunto do MongoDB tem o seu próprio dicionário, a ser criado por quem o trata.
+
 ## Colunas originais (agrupadas só para facilitar a leitura)
 
 | Grupo | Colunas |
