@@ -1,0 +1,16 @@
+gateways:
+  local:
+    connection:
+      type: mysql
+      host: localhost
+      port: 3306
+      user: root
+      password: "{{ env_var('MYSQL_PASSWORD') }}"
+      database: gaming_mental
+
+default_gateway: local
+
+model_defaults:
+  dialect: mysql
+
+virtual_environment_mode: dev_only
