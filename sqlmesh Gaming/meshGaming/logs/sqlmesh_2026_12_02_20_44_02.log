@@ -1,3 +1,0 @@
-2026-12-02 20:44:23,077 - MainThread - sqlmesh.core.engine_adapter.base - INFO - Connection to the database was lost. Reconnecting... (base.py:2590)
-2026-12-02 20:44:23,617 - MainThread - sqlmesh.core.engine_adapter.base - INFO - Connection to the database was lost. Reconnecting... (base.py:2590)
-2026-12-02 20:44:24,721 - MainThread - root - INFO - Shutting down the event dispatcher (dispatcher.py:159)

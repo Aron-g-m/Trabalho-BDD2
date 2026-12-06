@@ -1,3 +1,0 @@
-2026-12-02 22:07:28,213 - MainThread - sqlmesh.core.config.connection - INFO - Creating new DuckDB adapter for in-memory database (connection.py:518)
-2026-12-02 22:07:28,632 - MainThread - sqlmesh.core.console - WARNING - Model '"sqlmesh_example"."full_model"' was not found at C:\Users\lucas\OneDrive\Área de Trabalho\meshGaming\tests\test_full_model.yaml (console.py:2338)
-2026-12-02 22:08:18,055 - MainThread - root - INFO - Shutting down the event dispatcher (dispatcher.py:159)
