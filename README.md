@@ -1,6 +1,6 @@
 # Gaming and Mental Health: pipeline de dados
 
-Projeto com dois bancos de dados sobre o mesmo conjunto de dados:
+Projeto com dois bancos de dados sobre dois conjuntos de dados diferentes:
 
 | Pasta | Banco | Estado |
 |---|---|---|
@@ -8,5 +8,4 @@ Projeto com dois bancos de dados sobre o mesmo conjunto de dados:
 | [`DocumentalMongoDB/`](DocumentalMongoDB) | MongoDB | em andamento |
 
 O dicionário de dados e as regras de transformação estão em
-[`docs/dicionario_de_dados.md`](docs/dicionario_de_dados.md). A chave comum
-entre os bancos é `id_player`.
+[`docs/dicionario_de_dados.md`](docs/dicionario_de_dados.md).
