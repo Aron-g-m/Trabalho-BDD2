@@ -1,3 +1,13 @@
+"""
+================================ Inspecionar.py ================================ 
+
+É um visualizador das tabelas no DuckDB, pois o próprio é um arquivo em binário, e não é possível abrir
+diretamente. O script irá listar todas as tabelas e colunas do banco de dados, assim como a quantidade de linhas em cada tabela.
+
+Primeiro se deve rodas o carregaDados para criar o banco de análise.duckdb, e depois rodar este script para inspecionar o banco de dados.
+O script irá imprimir no console todas as tabelas e colunas do banco de dados
+"""
+
 from pathlib import Path
 import duckdb
 

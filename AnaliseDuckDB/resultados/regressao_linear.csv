@@ -1,0 +1,5 @@
+resposta,amostra,n,beta_horas_jogo,beta_sono,beta_idade,R2
+depression_score,todos os jogadores,25150,-0.003,-0.002,0.0,0.0
+depression_score,sem outliers,18655,-0.01,-0.004,-0.0,0.0
+anxiety_score,todos os jogadores,25150,-0.004,0.005,0.005,0.0
+anxiety_score,sem outliers,18655,0.004,0.012,0.011,0.0

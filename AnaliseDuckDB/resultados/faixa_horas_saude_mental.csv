@@ -1,0 +1,8 @@
+,depression_score,depression_score,depression_score,depression_score,anxiety_score,anxiety_score,anxiety_score,anxiety_score,loneliness_score,loneliness_score,loneliness_score,loneliness_score,sleep_hours,sleep_hours,sleep_hours,sleep_hours
+,mean,std,count,median,mean,std,count,median,mean,std,count,median,mean,std,count,median
+faixa_horas,,,,,,,,,,,,,,,,
+0-2,5.06,2.42,6689,5.03,5.02,1.99,6689,5.03,4.99,1.98,6689,5.02,6.98,1.5,6689,7.01
+2-4,4.99,2.44,8209,5.01,4.98,1.96,8209,5.01,5.02,1.95,8209,5.02,6.97,1.52,8209,6.97
+4-6,5.01,2.38,5228,5.0,4.98,1.96,5228,4.96,5.0,1.99,5228,4.98,7.02,1.49,5228,7.03
+6-8,4.98,2.35,2714,4.97,4.98,1.98,2714,4.99,5.03,1.94,2714,5.01,6.98,1.52,2714,6.94
+8+,5.01,2.41,2310,4.98,5.0,1.96,2310,5.02,4.99,1.97,2310,4.97,7.01,1.5,2310,7.04

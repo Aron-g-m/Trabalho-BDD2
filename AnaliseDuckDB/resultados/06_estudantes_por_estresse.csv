@@ -1,0 +1,6 @@
+,Sleep Duration (hrs),Sleep Duration (hrs),Sleep Duration (hrs),Screen Time (hrs/day),Screen Time (hrs/day),Screen Time (hrs/day),Physical Activity (hrs/week),Physical Activity (hrs/week),Physical Activity (hrs/week)
+,count,mean,median,count,mean,median,count,mean,median
+Stress Level,,,,,,,,,
+High,181,6.47,6.5,181,7.06,6.9,181,5.15,5.5
+Low,327,6.51,6.6,327,6.88,6.9,327,4.84,4.8
+Medium,492,6.4,6.4,492,6.87,6.9,492,5.08,4.95

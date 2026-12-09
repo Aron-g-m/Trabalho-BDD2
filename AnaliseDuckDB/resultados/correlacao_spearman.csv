@@ -1,0 +1,11 @@
+,daily_gaming_hours,sleep_hours,addiction_level,night_gaming_ratio,toxic_exposure,social_interaction_score,loneliness_score,anxiety_score,depression_score,happiness_score
+daily_gaming_hours,1.0,0.004,0.848,-0.004,-0.001,-0.003,-0.001,-0.006,-0.005,-0.001
+sleep_hours,0.004,1.0,0.002,0.001,-0.005,-0.006,-0.0,0.008,-0.0,-0.005
+addiction_level,0.848,0.002,1.0,-0.001,-0.0,-0.006,0.001,0.003,-0.006,-0.0
+night_gaming_ratio,-0.004,0.001,-0.001,1.0,-0.003,-0.004,-0.002,-0.007,-0.015,0.003
+toxic_exposure,-0.001,-0.005,-0.0,-0.003,1.0,-0.004,-0.002,-0.014,-0.001,0.003
+social_interaction_score,-0.003,-0.006,-0.006,-0.004,-0.004,1.0,-0.0,0.008,0.008,0.001
+loneliness_score,-0.001,-0.0,0.001,-0.002,-0.002,-0.0,1.0,-0.007,0.011,-0.009
+anxiety_score,-0.006,0.008,0.003,-0.007,-0.014,0.008,-0.007,1.0,-0.004,0.005
+depression_score,-0.005,-0.0,-0.006,-0.015,-0.001,0.008,0.011,-0.004,1.0,0.004
+happiness_score,-0.001,-0.005,-0.0,0.003,0.003,0.001,-0.009,0.005,0.004,1.0
